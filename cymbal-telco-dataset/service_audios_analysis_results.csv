@@ -1,0 +1,870 @@
+audio_gcs_uri,subscriber_key,agent_name,transcript,summary,keywords,sentiment,agent_suggested_response_summary,actionable_next_steps,error_type,error_details,raw_gemini_response
+gs://aj1-test/generated_contract_audio/Arthur_Jones_UDLcrndrK79l3mktL02zepkML1keTkTY6lmLeTC0_David_20250603_183648.mp3,UDLcrndrK79l3mktL02zepkML1keTkTY6lmLeTC0,David,"[0:00-0:05] David: Symbol Telecom, David speaking. How can I help you?
+[0:05-0:11] David: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:11-0:26] Customer: Yes, my subscriber key is UDLCRNDRK79L3MKT+L02ZPKML1KETKTY6LML etcetera zero equals.
+[0:26-0:41] David: Thank you, Arthur Jones. I've successfully located your account with subscriber key UDLCRNDRK79L3MKT+L02ZPKML1KETKTY6LML etcetera zero equals. How can I assist you today?
+[0:41-0:59] Arthur Jones: My last bill was a bit higher than usual. I believe my first three months half price, 12 pounds and 50 pence per month then 25 pounds per month on the symbol standard plan might have expired. Can you check and see if there are any new offers available?
+[0:59-1:18] David: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:18-1:22] Arthur Jones: Okay, thank you. I'd appreciate that.
+[1:22-1:33] David: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:33-1:37] Arthur Jones: Yes, tell me about option X.
+[1:37-1:43] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:43-1:47] Arthur Jones: No, I think that covers my main question for now. Thank you.
+[1:47-1:52] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:52-1:54] Arthur Jones: Yes, quite clear.
+[1:54-1:59] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:59-2:03] Arthur Jones: No, I think that covers my main question for now. Thank you.
+[2:03-2:08] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:08-2:10] Arthur Jones: Yes, quite clear.
+[2:10-2:15] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:15-2:19] Arthur Jones: No, I think that covers my main question for now. Thank you.
+[2:19-2:22] David: Were you satisfied with the resolution provided?
+[2:22-2:25] Arthur Jones: Yes, I'm satisfied with that outcome.
+[2:25-2:30] David: You're welcome, Arthur Jones. Thank you for calling Symbol Telecom. Have a great day.
+[2:30-2:31] Arthur Jones: Goodbye.","Arthur Jones called Symbol Telecom because his bill was higher than usual, as his initial half-price promotion had expired. He inquired about new offers. The agent, David, identified two potential options (X and Y plan upgrade) and offered to provide more details about option X. Arthur Jones was satisfied with the outcome.","subscriber key, higher bill, half-price promotion, new offers, Symbol Telecom, service plan, option X, option Y, Arthur Jones, David",Positive,The agent offered to check for new promotions and identified two potential options: a new offer for X or a slight upgrade to the Y plan.,"Provide Arthur Jones with detailed information about option X., Ensure the customer's account is updated with the chosen plan., Monitor customer satisfaction with the new plan.",,,
+gs://aj1-test/generated_contract_audio/David_Rodriguez_HUYOM25p537N0yzGKwvfej0buHbjzRxnzbit9BGlBqI_David_20250603_183710.mp3,HUYOM25p537N0yzGKwvfej0buHbjzRxnzbit9BGlBqI,David,"[0:00-0:05] David: Symbol Telecom, David speaking. How can I help you?
+[0:05-0:12] David: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:12-0:29] Customer: Yes, my subscriber key is h u y o m 25 p 537 n 0 y z g k w b f e j 0 b u b b e g r x n z b i t 9 b g l b q i equals.
+[0:29-0:43] David Rodriguez: Thank you, David Rodriguez. I've successfully located your account with subscriber key h u y o m 25 p 537 n 0 y z g k w b f e j 0 b u b b e g r x n z b i t 9 b g l b q i equals. How can I assist you today?
+[0:43-1:02] Customer: My last bill was a bit higher than usual. I believe my first three months half price, 12 pounds and 50 pence per month then 25 pounds per month on the symbol standard plan might have expired. Can you check and see if there are any new offers available?
+[1:02-1:20] David Rodriguez: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:20-1:24] Customer: Okay, thank you. I'd appreciate that.
+[1:24-1:36] David Rodriguez: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:36-1:39] Customer: Yes, tell me about option X.
+[1:39-1:45] David Rodriguez: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:45-1:49] Customer: No, I think that covers my main question for now. Thank you.
+[1:49-1:54] David Rodriguez: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:54-1:56] Customer: Yes, quite clear.
+[1:56-2:02] David Rodriguez: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:02-2:06] Customer: No, I think that covers my main question for now. Thank you.
+[2:06-2:11] David Rodriguez: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:11-2:13] Customer: Yes, quite clear.
+[2:13-2:19] David Rodriguez: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:19-2:23] Customer: No, I think that covers my main question for now. Thank you.
+[2:23-2:26] David Rodriguez: Were you satisfied with the resolution provided?
+[2:26-2:29] Customer: Yes, thank you. That was very helpful.
+[2:29-2:34] David Rodriguez: You're welcome, David Rodriguez. Thank you for calling Symbol Telecom. Have a great day.
+[2:34-2:35] Customer: Goodbye.","The customer called to inquire about their bill being higher than expected after their initial promotional period ended. They wanted to know if any new offers were available. The agent, David, confirmed the end of the promotion and offered information on two new options, X and Y. The customer requested more information about option X and expressed satisfaction with the service.","subscriber key, billing inquiry, promotional period, new offers, Symbol Telecom, David Rodriguez, option X, option Y, service plan, customer satisfaction",Positive. The customer explicitly stated they were satisfied with the resolution and found the service helpful.,"The agent identified the end of the customer's promotional period and offered two new options, X and Y, to potentially lower their bill.","Provide the customer with detailed information about option X as requested., Follow up with the customer to see if they want to proceed with option X or Y., Ensure the customer's account is updated with the chosen plan.",,,
+gs://aj1-test/generated_contract_audio/Joseph_Hernandez_vU6UrYJAr7Pj4bkpTfywNEVWv4HowBszkbp5xkHxA4_David_20250603_183716.mp3,vU6UrYJAr7Pj4bkpTfywNEVWv4HowBszkbp5xkHxA4,David,"[0:00-0:05] David: Symbol Telecom, David speaking. How can I help you?
+[0:05-0:11] David: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:11-0:23] Customer: Yes, my subscriber key is V6rear7PJ4BKPTFYWNEBVWB4HowBSZKBp5XKHXA4equals.
+[0:23-0:36] David: Thank you, Joseph Hernandez. I've successfully located your account with subscriber key V6rear7PJ4BKPTFYWNEBVWB4HowBSZKBp5XKHXA4equals. How can I assist you today?
+[0:36-0:45] Customer: This is ridiculous. I'm paying for 50 megabits per second on my Symbol standard plan and it's crawling. What are you going to do about this?
+[0:45-0:55] David: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:55-0:55] Customer: Yes.
+[0:56-1:01] Customer: I tried that earlier today, but it didn't seem to make much difference.
+[1:01-1:18] David: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:18-1:22] Customer: Let's try some troubleshooting steps first. What's next?
+[1:22-1:27] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:27-1:31] Customer: No, I think that covers my main question for now. Thank you.
+[1:31-1:35] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:35-1:37] Customer: Yes, quite clear.
+[1:37-1:42] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:42-1:46] Customer: No, I think that covers my main question for now. Thank you.
+[1:46-1:50] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:50-1:52] Customer: Yes, quite clear.
+[1:52-1:57] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:57-2:01] Customer: No, I think that covers my main question for now. Thank you.
+[2:01-2:04] David: Were you satisfied with the resolution provided?
+[2:04-2:08] Customer: Honestly, not really. I still feel the issue isn't fully resolved.
+[2:08-2:19] David: I understand and I apologize if we haven't met your expectations fully today. I've noted your feedback. Is there a specific part you'd like me to revisit or document for further review?
+[2:19-2:23] Customer: No, that's okay for now. I'll think about it. Thanks.
+[2:23-2:28] David: You're welcome, Joseph Hernandez. Thank you for calling Symbol Telecom. Have a great day.
+[2:28-2:29] Customer: Goodbye.","Joseph Hernandez called Symbol Telecom to complain about slow internet speeds despite paying for a 50 Mbps plan. He had already rebooted his router. The agent, David, found no immediate network issues and offered further troubleshooting or a technician visit. The customer was not satisfied with the resolution.","internet speed, 50 Mbps, slow internet, troubleshooting, reboot router, technician visit, SLA clause, Symbol Telecom, subscriber key, network issues",Negative. The customer explicitly stated they were not satisfied with the resolution.,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit.","Escalate the issue to a network specialist for further investigation of potential network performance issues in the customer's area., Document the customer's dissatisfaction and the troubleshooting steps already taken., Follow up with the customer to offer additional support or schedule a technician visit if the issue persists.",,,
+gs://aj1-test/generated_contract_audio/Richard_Clark_INYnFN5tJ3wlvrok7A5Lo9mgFHUr9whil6vxdI9RF6g_David_20250603_183741.mp3,INYnFN5tJ3wlvrok7A5Lo9mgFHUr9whil6vxdI9RF6g,David,"[0:00-0:05] David: Symbol Telecom, David speaking. How can I help you?
+[0:05-0:11] David: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:11-0:24] Customer: Yes, my subscriber key is INYNFN5TJ3WLVR0K7A5LO9MGFHUR9WILL6VXDI9RF6 grams equals.
+[0:24-0:38] David: Thank you, Richard Clark. I've successfully located your account with subscriber key INYNFN5TJ3WLVR0K7A5LO9MGFHUR9WILL6VXDI9RF6 grams equals. How can I assist you today?
+[0:38-0:48] Customer: I've noticed my internet speeds for my Symbol standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:48-0:59] David: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:59-1:04] Customer: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:04-1:21] David: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained inter performance if this continues.
+[1:21-1:25] Customer: Let's try some troubleshooting steps first. What's next?
+[1:25-1:30] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:30-1:33] Customer: No, I think that covers my main question for now. Thank you.
+[1:33-1:37] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:37-1:39] Customer: Yes, quite clear.
+[1:39-1:44] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:44-1:47] Customer: No, I think that covers my main question for now. Thank you.
+[1:47-1:51] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:51-1:53] Customer: Yes, quite clear.
+[1:53-1:58] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:58-2:01] Customer: No, I think that covers my main question for now. Thank you.
+[2:01-2:04] David: Were you satisfied with the resolution provided?
+[2:04-2:07] Customer: Yes, I'm satisfied with that outcome.
+[2:07-2:12] David: You're welcome, Richard Clark. Thank you for calling Symbol Telecom. Have a great day.
+[2:12-2:13] Customer: Goodbye.","Richard Clark called Symbol Telecom to report slower than expected internet speeds on his standard plan. He had already tried rebooting his router. The agent, David, checked the line and found no immediate issues. They agreed to try further troubleshooting steps.","internet speed, Symbol Telecom, subscriber key, troubleshooting, 50 megabits per second, reboot router, standard plan, diagnostics, SLA clause, technician visit",Positive,"The agent suggested running diagnostics, checking the line, further troubleshooting steps, or scheduling a technician visit.","Provide the customer with the next troubleshooting steps to try., Monitor the customer's internet speed after troubleshooting to ensure the issue is resolved., If troubleshooting fails, schedule a technician visit.",,,
+gs://aj1-test/generated_contract_audio/Sarah_Brown_Pk8jiFEp0TNrwe6zk4dGON1jxsIHIOdXk0jzUKL2OWk_David_20250603_183743.mp3,Pk8jiFEp0TNrwe6zk4dGON1jxsIHIOdXk0jzUKL2OWk,David,"[0:00-0:05] David: Symbol Telecom, David speaking. How can I help you?
+[0:05-0:12] David: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:12-0:25] Customer: Yes, my subscriber key is PK8JIFEP0TN6ZK4DGON1JXSIHIODXK0JZUKL20WK equals.
+[0:25-0:38] David: Thank you, Sarah Brown. I've successfully located your account with subscriber key PK8JIFEP0TN6ZK4DGON1JXSIHIODXK0JZUKL20WK equals. How can I assist you today?
+[0:38-0:49] Customer: I've noticed my internet speeds for my Symbol standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:49-1:01] David: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[1:01-1:07] Customer: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:07-1:26] David: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained interperformance if this continues.
+[1:26-1:30] Customer: Let's try some troubleshooting steps first. What's next?
+[1:30-1:36] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:36-1:40] Customer: No, I think that covers my main question for now. Thank you.
+[1:40-1:45] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:45-1:47] Customer: Yes, quite clear.
+[1:47-1:53] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:53-1:57] Customer: No, I think that covers my main question for now. Thank you.
+[1:57-2:02] David: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:02-2:04] Customer: Yes, quite clear.
+[2:04-2:10] David: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:10-2:14] Customer: No, I think that covers my main question for now. Thank you.
+[2:14-2:17] David: Were you satisfied with the resolution provided?
+[2:17-2:19] Customer: You've been great. Thanks.
+[2:19-2:25] David: You're welcome, Sarah Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:25-2:26] Customer: Goodbye.","Sarah Brown called Symbol Telecom to report slower than expected internet speeds on her standard plan. She expected 50 megabits per second. She had already tried rebooting her router. The agent, David, checked the line and found no immediate issues. They agreed to try further troubleshooting steps. The customer confirmed understanding of the service plan details and expressed satisfaction with the service.","internet speed, Symbol Telecom, 50 megabits per second, subscriber key, troubleshooting, standard plan, reboot router, SLA clause, technician visit, service plan",Positive,"The agent suggested running diagnostics, checking the line, further troubleshooting steps, or scheduling a technician visit. He also mentioned a potential SLA clause.","Continue troubleshooting steps with the customer to resolve the internet speed issue., Investigate potential network issues affecting the customer's internet speed., If troubleshooting is unsuccessful, schedule a technician visit., Review the SLA clause regarding sustained interperformance.",,,
+gs://aj1-test/generated_contract_audio/Anthony_Lee_rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg_Emily_20250603_183643.mp3,rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg,Emily,"[0:00-0:05] Emily: Hello, Anthony Lee. Thank you for calling Symbol Telecom. This is Emily.
+[0:05-0:12] Emily: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:12-0:26] Anthony Lee: Yes, my subscriber key is RJJL7RF9URML8983XABE74J500XSC7KQLJG74FWGBEGEQUALS.
+[0:26-0:39] Emily: Thank you. Anthony Lee, I've successfully located your account with subscriber key RJJL7RF9URML8983XABE74J500XSC7KQLJG74FWGBEGEQUALS. How can I assist you today?
+[0:39-0:54] Anthony Lee: I'm considering my options and wanted to understand what the early termination fee would be if I were to cancel my 36 months contract before the 5th of November 2027. My current plan is the Symbol Standard plan.
+[0:54-1:11] Emily: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your 36 months term.
+[1:11-1:18] Anthony Lee: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:18-1:29] Emily: That's a good way to estimate it. Yes, it would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:29-1:35] Anthony Lee: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:35-1:42] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:42-1:47] Anthony Lee: No, I think that covers my main question for now. Thank you.
+[1:47-1:53] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:53-1:55] Anthony Lee: Yes, quite clear.
+[1:55-2:02] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:02-2:07] Anthony Lee: No, I think that covers my main question for now. Thank you.
+[2:07-2:13] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:13-2:15] Anthony Lee: Yes, quite clear.
+[2:15-2:22] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:22-2:27] Anthony Lee: No, I think that covers my main question for now. Thank you.
+[2:27-2:35] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[2:35-2:38] Anthony Lee: Yes, thank you. That was very helpful.
+[2:38-2:45] Emily: You're welcome. Anthony Lee, thank you for calling Symbol Telecom. Have a great day.
+[2:45-2:46] Anthony Lee: Goodbye.","Anthony Lee called Symbol Telecom to inquire about the early termination fee for his 36-month contract, specifically if he were to cancel before November 5, 2027. Emily, the agent, explained the fee calculation based on remaining monthly charges or a fixed amount. Anthony was satisfied with the explanation and declined a precise calculation at this time, as he was only exploring options.","early termination fee, subscriber key, Symbol Telecom, contract, monthly charges, Symbol Standard plan, cancellation, account details, service plan",Neutral,The agent clarified the early termination fee calculation based on the customer's contract terms.,None. The customer was only exploring options and did not require further action at this time.,,,
+gs://aj1-test/generated_contract_audio/Anthony_Miller_rLeuNeD3ZMo7OZSSJwSyBNBLpFM5L5U3wFmukRI_Emily_20250603_183645.mp3,rLeuNeD3ZMo7OZSSJwSyBNBLpFM5L5U3wFmukRI,Emily,"[0:00-0:05] Emily: Hello, Anthony Miller. Thank you for calling Symbol Telecom. This is Emily.
+[0:05-0:11] Emily: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:11-0:26] Anthony Miller: Yes, my subscriber key is Relun D3+ZMO+7OZSSJWSYBNBLPFM5L5U3WFMUKRI equals.
+[0:26-0:41] Emily: Thank you. Anthony Miller, I've successfully located your account with subscriber key Relune D3+ZMO+7OZSSJWSYBNBLPFM5L5U3WFMUKRI equals. How can I assist you today?
+[0:41-0:52] Anthony Miller: I've noticed my internet speeds for my Symbol Standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:52-1:04] Emily: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[1:04-1:09] Anthony Miller: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:09-1:29] Emily: Okay. Thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:29-1:33] Anthony Miller: Let's try some troubleshooting steps first. What's next?
+[1:33-1:38] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:38-1:42] Anthony Miller: No, I think that covers my main question for now. Thank you.
+[1:42-1:47] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:47-1:49] Anthony Miller: Yes, quite clear.
+[1:49-1:54] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:54-1:58] Anthony Miller: No, I think that covers my main question for now. Thank you.
+[1:58-2:03] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:03-2:05] Anthony Miller: Yes, quite clear.
+[2:05-2:10] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:10-2:14] Anthony Miller: No, I think that covers my main question for now. Thank you.
+[2:14-2:20] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[2:20-2:22] Anthony Miller: You've been great. Thanks.
+[2:22-2:27] Emily: You're welcome. Anthony Miller, thank you for calling Symbol Telecom. Have a great day.
+[2:27-2:28] Anthony Miller: Goodbye.","Anthony Miller called Symbol Telecom to report slower than expected internet speeds on his Symbol Standard plan. He expected 50 megabits per second. He had already tried rebooting his router. The agent, Emily, checked the line and found no immediate issues. She offered further troubleshooting steps or scheduling a technician visit. Anthony chose to try troubleshooting steps first. The call ended with a satisfaction check and a positive response from the customer.","internet speed, Symbol Telecom, troubleshooting, subscriber key, 50 megabits per second, router reboot, Symbol Standard plan, technician visit, SLA clause, diagnostics",Positive,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit to address the customer's slow internet speed issue.","Guide the customer through further troubleshooting steps to diagnose the internet speed issue., If troubleshooting fails, schedule a technician visit to investigate the problem on-site., Review the customer's SLA to determine if the sustained underperformance qualifies for any compensation or service adjustments.",,,
+gs://aj1-test/generated_contract_audio/Charles_Smith_INYnFN5tJ3wlvrok7A5Lo9mgFHUr9whil6vxdI9RF6g_Emily_20250603_183706.mp3,INYnFN5tJ3wlvrok7A5Lo9mgFHUr9whil6vxdI9RF6g,Emily,"[0:00-0:05] Emily: Hello Charles Smith. Thank you for calling Symbol Telecom. This is Emily.
+[0:05-0:12] Emily: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:12-0:26] Charles Smith: Yes, my subscriber key is INYNFN5TJ3WLBROK7A5LO9MGFHUR9WILL6VXDI9RF6grams equals.
+[0:26-0:39] Emily: Thank you, Charles Smith. I've successfully located your account with subscriber key INYNFN5TJ3WLBROK7A5LO9MGFHUR9WILL6VXDI9RF6G equals. How can I assist you today?
+[0:39-0:49] Charles Smith: I've noticed my internet speeds for my Symbol Standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:49-0:59] Emily: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:59-1:04] Charles Smith: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:04-1:22] Emily: Okay. Thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:22-1:26] Charles Smith: Let's try some troubleshooting steps first. What's next?
+[1:26-1:32] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:32-1:36] Charles Smith: No, I think that covers my main question for now. Thank you.
+[1:36-1:41] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:41-1:43] Charles Smith: Yes, quite clear.
+[1:43-1:49] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:49-1:52] Charles Smith: No, I think that covers my main question for now. Thank you.
+[1:52-1:57] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:57-1:59] Charles Smith: Yes, quite clear.
+[1:59-2:05] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:05-2:08] Charles Smith: No, I think that covers my main question for now. Thank you.
+[2:08-2:14] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[2:14-2:16] Charles Smith: You've been great. Thanks.
+[2:16-2:22] Emily: You're welcome, Charles Smith. Thank you for calling Symbol Telecom. Have a great day.
+[2:22-2:23] Charles Smith: Goodbye.","Charles Smith called Symbol Telecom to report slower than expected internet speeds on his 50 megabits per second plan. He had already tried rebooting his router. The agent, Emily, checked the line and found no immediate issues. She offered further troubleshooting steps or a technician visit and mentioned a potential SLA clause for sustained underperformance. The customer opted for troubleshooting steps first, but the call ended before any specific steps were taken. The agent confirmed the customer understood the details discussed.","internet speed, troubleshooting, subscriber key, Symbol Telecom, 50 megabits per second, reboot router, SLA clause, technician visit, network issues, standard plan",Neutral,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit, mentioning a potential SLA clause for sustained underperformance.","Follow up with Charles Smith to continue troubleshooting steps for his internet speed issue., Document the reported issue and troubleshooting attempts in Charles Smith's account., If troubleshooting fails, schedule a technician visit for Charles Smith., Review the SLA clause regarding sustained underperformance to determine eligibility if the issue persists.",,,
+gs://aj1-test/generated_contract_audio/Karen_Hernandez_voHQUXbg7ELqJ21mKicZFCQiPUJe6BdqtqyMmTbI0_Emily_20250603_183719.mp3,voHQUXbg7ELqJ21mKicZFCQiPUJe6BdqtqyMmTbI0,Emily,"[0:00-0:07] Emily: Hello Karen Hernandez. Thank you for calling Simple Telecom. This is Emily. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:07-0:17] Karen Hernandez: Yes, my subscriber key is VOHQ+G7ELQJ21MKICZFCQIPUJE6BDQTMBI0=
+[0:17-0:27] Emily: Thank you, Karen Hernandez. I've successfully located your account with subscriber key vocub plus G7ELQJ21MKICZFCQIPUJE6BD QTMBI0 equals. How can I assist you today?
+[0:27-0:39] Karen Hernandez: Why has my bill suddenly gone up? I thought my first three months half price. 12 pounds and 50 pence per month, then 25 pounds per month was for longer. This is a bait and switch.
+[0:39-0:55] Emily: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month, then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:55-0:58] Karen Hernandez: Okay, thank you. I'd appreciate that.
+[0:58-1:09] Emily: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:09-1:11] Karen Hernandez: Yes, tell me about option X.
+[1:11-1:15] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:15-1:18] Karen Hernandez: No, I think that covers my main question for now. Thank you.
+[1:18-1:22] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:22-1:23] Karen Hernandez: Yes, quite clear.
+[1:23-1:27] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:27-1:30] Karen Hernandez: No, I think that covers my main question for now. Thank you.
+[1:30-1:34] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:34-1:35] Karen Hernandez: Yes, quite clear.
+[1:35-1:39] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Karen Hernandez: No, I think that covers my main question for now. Thank you.
+[1:42-1:46] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:46-1:49] Karen Hernandez: No, I think that covers my main question for now. Thank you.
+[1:49-1:54] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[1:54-1:57] Karen Hernandez: Honestly, not really. I still feel the issue isn't fully resolved.
+[1:57-2:07] Emily: I understand and I apologize if we haven't met your expectations fully today. I've noted your feedback. Is there a specific part you'd like me to revisit or document for further review?
+[2:07-2:11] Karen Hernandez: No, that's okay for now. I'll think about it. Thanks.
+[2:11-2:16] Emily: You're welcome, Karen Hernandez. Thank you for calling Simple Telecom. Have a great day.
+[2:16-2:17] Karen Hernandez: Goodbye.","Karen Hernandez called Simple Telecom to inquire about a sudden increase in her bill. She believed her initial three-month half-price promotion should have lasted longer. Emily, the agent, confirmed the promotion had ended and offered to explore new promotions for Karen. Karen requested information about option X. Although Emily offered further assistance, Karen declined, stating the issue wasn't fully resolved but also declining immediate further review.","bill increase, subscriber key, half-price promotion, new promotions, customer service, Simple Telecom, option X, service plan, customer satisfaction, feedback","Mixed. Karen expressed dissatisfaction with the bill increase and felt the issue wasn't fully resolved, indicating a negative sentiment. However, she was polite and thanked the agent, suggesting a more neutral or slightly positive aspect.",The agent offered to check for new promotions and presented two options: 'X' and an upgrade to 'Y' plan.,"Review Karen Hernandez's account and billing history to ensure accuracy., Document Karen's feedback regarding the perceived 'bait and switch' for internal review and potential policy adjustments., Follow up with Karen Hernandez in a few days to see if she has decided on option X or if she requires further assistance., Analyze the effectiveness of the initial promotion and its communication to customers to prevent similar misunderstandings in the future., Ensure agents are thoroughly trained on explaining promotion terms and conditions clearly.",,,
+gs://aj1-test/generated_contract_audio/Nancy_Thompson_wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw_Emily_20250603_183739.mp3,wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw,Emily,"[0:00-0:05] Emily: Hello, Nancy Thompson. Thank you for calling Symbol Telecom. This is Emily.
+[0:05-0:11] Emily: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:11-0:22] Customer: Yes, my subscriber key is w+LkYNn4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=
+[0:22-0:32] Emily: Thank you. Nancy Thompson, I've successfully located your account with subscriber key w+LkYNn4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=. How can I assist you today?
+[0:32-0:52] Customer: My last bill was a bit higher than usual. I believe my first three months half price, 12 pounds and 50 pence per month then 25 pounds per month on the Symbol Fiber Ultra 500 megabits per second might have expired. Can you check and see if there are any new offers available?
+[0:52-1:11] Emily: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:11-1:14] Customer: Okay, thank you. I'd appreciate that.
+[1:14-1:24] Emily: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:24-1:27] Customer: Yes, tell me about option X.
+[1:27-1:32] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:32-1:36] Customer: No, I think that covers my main question for now. Thank you.
+[1:36-1:41] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:41-1:43] Customer: Yes, quite clear.
+[1:43-1:48] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:48-1:51] Customer: No, I think that covers my main question for now. Thank you.
+[1:51-1:56] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:56-1:58] Customer: Yes, quite clear.
+[1:58-2:03] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:03-2:06] Customer: No, I think that covers my main question for now. Thank you.
+[2:06-2:12] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[2:12-2:14] Customer: You've been great. Thanks.
+[2:14-2:19] Emily: You're welcome, Nancy Thompson. Thank you for calling Symbol Telecom. Have a great day.
+[2:19-2:20] Customer: Goodbye.","Nancy Thompson called Symbol Telecom because her bill was higher than expected after her initial promotional period ended. She inquired about new offers. The agent, Emily, identified two potential options (Offer X and an upgrade to Plan Y) and offered to provide more details. The customer requested information about Offer X. The call ended with a satisfaction check and a farewell.","subscriber key, higher bill, promotional period, new offers, Symbol Fiber Ultra 500, Option X, Plan Y, satisfaction check, telecom, customer service",Positive. The customer expressed gratitude and indicated satisfaction with the service provided.,The agent identified two potential options for the customer: a new offer called 'X' and a slight upgrade to the 'Y' plan.,"Provide the customer with detailed information about 'Option X' as requested., Document the customer's interest in 'Option X' for future follow-up if necessary.",,,
+gs://aj1-test/generated_contract_audio/Sarah_Clark_wXYGaC3Xby4NZqC1o8bG0LWezgBIgbTMuOv834QE_Emily_20250603_183745.mp3,wXYGaC3Xby4NZqC1o8bG0LWezgBIgbTMuOv834QE,Emily,"[0:00-0:05] Emily: Hello, Sarah Clark, thank you for calling Symbol Telecom. This is Emily. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:05-0:17] Customer: Yes, my subscriber key is Wexiga C3XBY4NZ+QC108BG0L Wes Big BTMU+OV834QE equals.
+[0:17-0:27] Emily: Thank you. Sarah Clark, I've successfully located your account with subscriber key Wexiga C3XBY4NZ+QC108BG0L Wesig Big BTMU+OV834QE equals. How can I assist you today?
+[0:27-0:42] Customer: My first three months half price, 12 pounds and 50 pence per month then 25 pounds per month, provided excellent value. As it's due to end, I was proactively calling to see if there are any loyalty offers I could move to.
+[0:42-0:59] Emily: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:59-1:01] Customer: Okay, thank you. I'd appreciate that.
+[1:01-1:12] Emily: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:12-1:15] Customer: Yes, tell me about option X.
+[1:15-1:19] Emily: Is there anything else I can clarify for you regarding this or any other aspect of your service today?
+[1:19-1:23] Customer: No, I think that covers my main question for now. Thank you.
+[1:23-1:27] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:27-1:28] Customer: Yes, quite clear.
+[1:28-1:32] Emily: Is there anything else I can clarify for you regarding this or any other aspect of your service today?
+[1:32-1:35] Customer: No, I think that covers my main question for now. Thank you.
+[1:35-1:39] Emily: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:39-1:40] Customer: Yes, quite clear.
+[1:40-1:44] Emily: Is there anything else I can clarify for you regarding this or any other aspect of your service today?
+[1:44-1:47] Customer: No, I think that covers my main question for now. Thank you.
+[1:47-1:52] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[1:52-1:54] Customer: Yes, you've resolved it perfectly.
+[1:54-1:58] Emily: You're welcome, Sarah Clark. Thank you for calling Symbol Telecom. Have a great day.
+[1:58-1:59] Customer: Goodbye.","Sarah Clark called Symbol Telecom to inquire about loyalty offers as her initial promotional period was ending. Emily, the agent, located the account using the subscriber key and offered two options: a new offer for X or an upgrade to Y plan. The customer requested more information about option X. The customer was satisfied with the resolution.","subscriber key, loyalty offers, promotional period, half price, new promotions, option X, option Y, service plan, Symbol Telecom, customer service",Positive. The customer explicitly stated that the issue was resolved perfectly and thanked the agent.,The agent offered two options to the customer: a new offer for X or a slight upgrade to Y plan for a small additional fee.,"Provide the customer with detailed information about 'Option X' as requested., Ensure the customer's account is updated with the chosen plan or offer., Follow up with the customer to confirm satisfaction with the new plan or offer.",,,
+gs://aj1-test/generated_contract_audio/Thomas_Lewis_3LBgFeCuoqRnmuxMPSijsrUOMUb6nMCa3bvvVojxRU_Emily_20250603_183746.mp3,3LBgFeCuoqRnmuxMPSijsrUOMUb6nMCa3bvvVojxRU,Emily,"[0:00-0:12] Emily: Hello Thomas Lewis. Thank you for calling Symbol Telecom. This is Emily. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:12-0:24] Thomas Lewis: Yes, my subscriber key is 3LBGFECUOQRNMUXMPSIJSROUMUB6NMCA3BBBBBOJXRU equals.
+[0:24-0:37] Emily: Thank you. Thomas Lewis. I've successfully located your account with subscriber key 3LBGFECUOQRNMUXMPSIJSROUMUB6NMCA3BBBBBOJXRU equals. How can I assist you today?
+[0:37-0:54] Thomas Lewis: My first three months half price, 12 pounds and 50 pence per month then 25 pounds per month, provided excellent value. As it's due to end, I was proactively calling to see if there are any loyalty offers I could move to.
+[0:54-1:14] Emily: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:14-1:17] Thomas Lewis: Okay, thank you. I'd appreciate that.
+[1:17-1:29] Emily: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:29-1:32] Thomas Lewis: Yes, tell me about option X.
+[1:32-1:37] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:37-1:41] Thomas Lewis: No, I think that covers my main question for now, thank you.
+[1:41-1:46] Emily: Just to be sure, are you clear on the details we discussed about your service_plan.
+[1:46-1:48] Thomas Lewis: Yes, quite clear.
+[1:48-1:53] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:53-1:57] Thomas Lewis: No, I think that covers my main question for now, thank you.
+[1:57-2:02] Emily: Just to be sure, are you clear on the details we discussed about your service_plan.
+[2:02-2:04] Thomas Lewis: Yes, quite clear.
+[2:04-2:09] Emily: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:09-2:13] Thomas Lewis: No, I think that covers my main question for now, thank you.
+[2:13-2:19] Emily: I hope I was able to assist you to your satisfaction today. Is there anything further I can help with?
+[2:19-2:22] Thomas Lewis: Absolutely, fantastic service. Thank you.
+[2:22-2:27] Emily: You're welcome, Thomas Lewis. Thank you for calling Symbol Telecom. Have a great day.
+[2:27-2:28] Thomas Lewis: Goodbye.","Thomas Lewis called Symbol Telecom to inquire about loyalty offers as his initial half-price promotion was ending. Emily, the agent, located his account using his subscriber key and presented him with two options: offer X and an upgrade to plan Y. Thomas asked to hear more about option X. The call ended with Thomas expressing satisfaction with the service.","subscriber key, loyalty offers, half price promotion, Symbol Telecom, customer service, plan X, plan Y, account details, service plan, Thomas Lewis",Positive. Thomas Lewis explicitly stated that he received 'fantastic service' and thanked the agent.,"Emily offered Thomas two options: a new offer for plan X or an upgrade to plan Y, after confirming his initial promotion had ended.","Provide Thomas Lewis with detailed information about plan X as requested., Document the customer's interest in loyalty offers for future reference., Ensure agents are trained to proactively offer relevant promotions to customers whose initial offers are expiring.",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Brown_dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE_John_20250528_044325.mp3,dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE,John,"[0:00-0:08] John: Hello, Beatrice Brown. Thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:08-0:18] Beatrice Brown: Yes, my subscriber key is DQNFTCLRP43Meters3NAMK3FDBLD2M0UBJOF79JL23OY6MCEequals.
+[0:18-0:29] John: Thank you, Beatrice Brown. I've successfully located your account with subscriber key DQNFTCLRP43Meters3NAMK3FDBLD2M0UBJOF79JL23OY6MCEequals. How can I assist you today?
+[0:29-0:39] Beatrice Brown: This is ridiculous. I'm paying for 100 megabits per second ultrafast on my Symbol Fiber Fast 100 megabits per second and it's crawling. What are you going to do about this?
+[0:39-0:50] John: I'm sorry to hear you're experiencing issues with your 100 megabits per second ultrafast speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:50-0:55] Beatrice Brown: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:55-1:12] John: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:12-1:15] Beatrice Brown: Let's try some troubleshooting steps first. What's next?
+[1:15-1:20] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:20-1:23] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:23-1:28] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:28-1:29] Beatrice Brown: Yes, quite clear.
+[1:29-1:34] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:34-1:37] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:37-1:42] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:42-1:43] Beatrice Brown: Yes, quite clear.
+[1:43-1:48] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:48-1:51] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:51-1:55] John: Awesome. Were you happy with the support you received from me today?
+[1:55-1:59] Beatrice Brown: Honestly, not really. I still feel the issue isn't fully resolved.
+[1:59-2:10] John: I understand and I apologize if we haven't met your expectations fully today. I've noted your feedback. Is there a specific part you'd like me to revisit or document for further review?
+[2:10-2:14] Beatrice Brown: No, that's okay for now. I'll think about it. Thanks.
+[2:14-2:18] John: You're welcome, Beatrice Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:18-2:19] Beatrice Brown: Goodbye.","Beatrice Brown called Symbol Telecom to complain about slow internet speeds despite paying for a 100 megabits per second ultrafast plan. The agent, John, had her reboot her router, checked the line, and offered further troubleshooting or a technician visit. The customer was not satisfied with the support received.","internet speed, ultrafast, subscriber key, troubleshooting, reboot router, technician visit, SLA clause, customer support, Symbol Telecom, slow internet",Negative. The customer explicitly stated she was not happy with the support and felt the issue was not resolved.,"The agent suggested rebooting the router, offered further troubleshooting steps, and proposed scheduling a technician visit.","Escalate the issue to a higher-level support team for further investigation., Schedule a technician visit to assess the customer's internet connection., Review the customer's account and service level agreement (SLA) to determine eligibility for compensation or service adjustments., Analyze network performance in the customer's area to identify potential issues., Follow up with the customer to ensure the issue is resolved and satisfaction is improved.",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Brown_dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE_John_20250528_044325.mp3,dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE,John,"[0:00-0:08] John: Hello, Beatrice Brown. Thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:08-0:18] Beatrice Brown: Yes, my subscriber key is DQNFTCLRP43 meters 3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals.
+[0:18-0:28] John: Thank you, Beatrice Brown. I've successfully located your account with subscriber key DQNFTCLRP43 meters 3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals. How can I assist you today?
+[0:28-0:38] Beatrice Brown: This is ridiculous. I'm paying for 100 megabits per second ultrafast on my symbol fiber fast 100 megabits per second and it's crawling. What are you going to do about this?
+[0:38-0:49] John: I'm sorry to hear you're experiencing issues with your 100 megabits per second ultrafast speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:49-0:54] Beatrice Brown: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:54-1:11] John: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:11-1:15] Beatrice Brown: Let's try some troubleshooting steps first. What's next?
+[1:15-1:19] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:19-1:23] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:23-1:27] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:27-1:29] Beatrice Brown: Yes, quite clear.
+[1:29-1:33] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:33-1:37] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:37-1:41] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:41-1:43] Beatrice Brown: Yes, quite clear.
+[1:43-1:47] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:47-1:51] Beatrice Brown: No, I think that covers my main question for now. Thank you.
+[1:51-1:54] John: Awesome. Were you happy with the support you received from me today?
+[1:54-1:58] Beatrice Brown: Honestly, not really. I still feel the issue isn't fully resolved.
+[1:58-2:09] John: I understand and I apologize if we haven't met your expectations fully today. I've noted your feedback. Is there a specific part you'd like me to revisit or document for further review?
+[2:09-2:13] Beatrice Brown: No, that's okay for now. I'll think about it. Thanks.
+[2:13-2:17] John: You're welcome, Beatrice Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:17-2:18] Beatrice Brown: Goodbye.","Beatrice Brown called Symbol Telecom to complain about slow internet speeds despite paying for a 100 megabits per second ultrafast plan. She had already tried rebooting her router. The agent, John, checked the line and found no immediate issues. He offered further troubleshooting or scheduling a technician visit. Beatrice opted for troubleshooting steps first. The call ended with the issue unresolved and Beatrice expressing dissatisfaction with the support received.","internet speed, ultrafast, 100 megabits per second, subscriber key, troubleshooting, router reboot, SLA clause, technician visit, Symbol Telecom, customer support",Negative. The customer explicitly stated she was not happy with the support and that the issue was not resolved.,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit.","Escalate the issue to a higher-level support team for further investigation., Proactively contact the customer to schedule a technician visit or offer alternative solutions., Review the customer's account and service history for any recurring issues., Analyze network performance in the customer's area to identify potential bottlenecks., Follow up with the customer to ensure the issue is resolved and satisfaction is improved.",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Smith_HUYOM25p537N0yzGKwvfej0buHbjzRxnzbit9BGlBqI_John_20250603_183658.mp3,HUYOM25p537N0yzGKwvfej0buHbjzRxnzbit9BGlBqI,John,"[0:00-0:05] John: Hello, Beatrice Smith, thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:05-0:18] Beatrice Smith: Yes, my subscriber key is h y o m 25 p 537 n 0 y z g k w b f e j 0 r x n b 9 b q equals.
+[0:18-0:29] John: Thank you, Beatrice Smith. I've successfully located your account with subscriber key h y o m 25 p 537 n 0 y z g k w v f e j 0 r x n b 9 b q equals. How can I assist you today?
+[0:29-0:40] Beatrice Smith: My 10 pounds off monthly for 12 months provided excellent value, as it's due to end. I was proactively calling to see if there are any loyalty offers I could move to.
+[0:40-0:54] John: I can check that for you. Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:54-0:57] Beatrice Smith: Okay, thank you. I'd appreciate that.
+[0:57-1:07] John: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:07-1:09] Beatrice Smith: Yes, tell me about option X.
+[1:10-1:14] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:14-1:17] Beatrice Smith: No, I think that covers my main question for now. Thank you.
+[1:17-1:21] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:21-1:22] Beatrice Smith: Yes, quite clear.
+[1:23-1:27] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:27-1:30] Beatrice Smith: No, I think that covers my main question for now. Thank you.
+[1:30-1:34] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:34-1:35] Beatrice Smith: Yes, quite clear.
+[1:36-1:40] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:40-1:43] Beatrice Smith: No, I think that covers my main question for now. Thank you.
+[1:43-1:47] John: Awesome. Were you happy with the support you received from me today?
+[1:47-1:50] Beatrice Smith: Absolutely, fantastic service. Thank you.
+[1:50-1:54] John: You're welcome, Beatrice Smith. Thank you for calling Symbol Telecom. Have a great day.
+[1:54-1:55] Beatrice Smith: Goodbye.","Beatrice Smith called Symbol Telecom because her 12-month discount of £10 per month had ended, and she wanted to inquire about new loyalty offers. The agent, John, identified two potential options: offer X and an upgrade to plan Y. The customer requested more information about option X. The customer was satisfied with the service.","loyalty offers, discount, subscriber key, customer service, plan upgrade, Symbol Telecom, option X, plan Y, monthly fee, promotions",Positive. The customer explicitly stated she received 'fantastic service' and was happy with the support.,The agent offered two potential options: a new offer for X or a slight upgrade to Y plan for a small additional fee.,"Provide the customer with detailed information about option X., Follow up with the customer to see if they want to proceed with option X or explore other options.",,,
+gs://aj1-test/generated_contract_audio/Charles_Jones_3LBgFeCuoqRnmuxMPSijsrUOMUb6nMCa3bvvVojxRU_John_20250603_183704.mp3,3LBgFeCuoqRnmuxMPSijsrUOMUb6nMCa3bvvVojxRU,John,"[0:00-0:09] John: Hello Charles Jones, thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:09-0:21] Charles Jones: Yes, my subscriber key is 3LBGFECUOQRNMUXMPSIJSRUOMUB6NMCA3BBBVOJXRU equals.
+[0:21-0:33] John: Thank you, Charles Jones. I've successfully located your account with subscriber key 3LBGFECUOQRNMUXMPSIJSRUOMUB6NMCA3BBBVOJXRU equals. How can I assist you today?
+[0:33-0:42] Charles Jones: I've noticed my internet speeds for my Symbol Standard plan seem a bit slower than the not applicable I expect. Could we look into that?
+[0:42-0:53] John: I'm sorry to hear you're experiencing issues with your not applicable speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:53-0:59] Charles Jones: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:59-1:17] John: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:17-1:21] Charles Jones: Let's try some troubleshooting steps first. What's next?
+[1:21-1:27] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:27-1:31] Charles Jones: No, I think that covers my main question for now. Thank you.
+[1:31-1:36] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:36-1:38] Charles Jones: Yes, quite clear.
+[1:38-1:44] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:44-1:48] Charles Jones: No, I think that covers my main question for now. Thank you.
+[1:48-1:53] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:53-1:55] Charles Jones: Yes, quite clear.
+[1:55-2:01] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:01-2:05] Charles Jones: No, I think that covers my main question for now. Thank you.
+[2:05-2:09] John: Awesome. Were you happy with the support you received from me today?
+[2:09-2:11] Charles Jones: You've been great. Thanks.
+[2:11-2:16] John: You're welcome, Charles Jones. Thank you for calling Symbol Telecom. Have a great day.
+[2:16-2:17] Charles Jones: Goodbye.","Charles Jones called Symbol Telecom to report slower than expected internet speeds on his Symbol Standard plan. He had already tried rebooting his router. The agent, John, checked the line and found no immediate network issues. He offered further troubleshooting steps or a technician visit, mentioning a potential SLA clause for sustained underperformance. Charles opted for troubleshooting steps first. The call ended with a customer satisfaction check, which was positive.","internet speed, Symbol Telecom, subscriber key, troubleshooting, router reboot, SLA clause, technician visit, network issues, customer support, Symbol Standard plan",Positive,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit, also mentioning a potential SLA clause.","Guide the customer through additional troubleshooting steps to resolve the internet speed issue., If troubleshooting fails, schedule a technician visit to investigate the problem further., Review the customer's SLA to determine if they are eligible for any compensation due to sustained underperformance.",,,
+gs://aj1-test/generated_contract_audio/Diana_Brown_wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw_John_20250603_183712.mp3,wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw,John,"[0:00-0:09] John: Hello, Diana Brown. Thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:09-0:19] Diana Brown: Yes, my subscriber key is W+LkYNn4yVmpzBW3+MiEzUyXSKCXUhLoKBj0r4DJuw equals.
+[0:19-0:29] John: Thank you, Diana Brown. I've successfully located your account with subscriber key W+LkYNn4yVmpzBW3+MiEzUyXSKCXUhLoKBj0r4DJuw equals. How can I assist you today?
+[0:29-0:38] Diana Brown: Why has my bill suddenly gone up? I thought my 10 pounds off monthly for 12 months was for longer. This is a bait and switch.
+[0:38-0:52] John: I can check that for you. Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:52-0:55] Diana Brown: Okay, thank you. I'd appreciate that.
+[0:55-1:05] John: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:05-1:07] Diana Brown: Yes, tell me about option X.
+[1:07-1:13] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:13-1:17] Diana Brown: No, I think that covers my main question for now. Thank you.
+[1:17-1:22] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:22-1:23] Diana Brown: Yes, quite clear.
+[1:23-1:29] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:29-1:32] Diana Brown: No, I think that covers my main question for now. Thank you.
+[1:32-1:37] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:37-1:38] Diana Brown: Yes, quite clear.
+[1:38-1:44] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:44-1:47] Diana Brown: No, I think that covers my main question for now. Thank you.
+[1:47-1:53] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:53-1:56] Diana Brown: No, I think that covers my main question for now. Thank you.
+[1:56-2:00] John: Awesome. Were you happy with the support you received from me today?
+[2:00-2:03] Diana Brown: I guess so, but I expected more.
+[2:03-2:08] John: You're welcome, Diana Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:08-2:09] Diana Brown: Goodbye.","Diana Brown called Symbol Telecom to inquire about a sudden increase in her bill. She believed her promotional discount of 10 pounds off monthly for 12 months should have lasted longer. The agent, John, confirmed the promotion had ended and offered to check for new promotions. He found a couple of options, X and Y, and offered to provide more details about option X. The customer seemed somewhat satisfied but expected more.","subscriber key, bill increase, promotion, discount, 10 pounds off, 12 months, options X and Y, Symbol Telecom, customer service, service plan","Mixed. The customer expresses dissatisfaction with the bill increase and states she expected more, but acknowledges the agent's efforts.","The agent offered to check for new promotions and presented two options, X and Y, to address the customer's concern about the bill increase after the promotional discount ended.","Provide the customer with detailed information about option X., Follow up with the customer to ensure satisfaction with the chosen option., Review customer service protocols to improve customer satisfaction and address concerns about promotional periods.",,,
+gs://aj1-test/generated_contract_audio/Diana_Jones_2kQBMhMrHMdw7dib85MNPnehjnkA63KIiQ2JoCxVk_John_20250603_183714.mp3,2kQBMhMrHMdw7dib85MNPnehjnkA63KIiQ2JoCxVk,John,"[0:00-0:08] John: Hello, Diana Jones. Thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:08-0:18] Diana Jones: Yes, my subscriber key is 2KQBMHRHDW7dib85MNPN+EHJNKA63KeyQ2JOCXVK=
+[0:18-0:26] John: Thank you, Diana Jones. I've successfully located your account with subscriber key 2KQBMHRHDW7dib85MNPN+EHJNKA63KeyQ2JOCXVK=. How can I assist you today?
+[0:26-0:33] Diana Jones: This is ridiculous. I'm paying for 50 megabits per second on my Symbol Standard plan and it's crawling. What are you going to do about this?
+[0:33-0:43] John: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:43-0:47] Diana Jones: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:47-1:02] John: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:02-1:05] Diana Jones: Let's try some troubleshooting steps first. What's next?
+[1:05-1:09] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:09-1:12] Diana Jones: No, I think that covers my main question for now. Thank you.
+[1:12-1:15] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:15-1:16] Diana Jones: Yes, quite clear.
+[1:16-1:20] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:20-1:23] Diana Jones: No, I think that covers my main question for now. Thank you.
+[1:23-1:26] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:26-1:27] Diana Jones: Yes, quite clear.
+[1:27-1:31] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:31-1:34] Diana Jones: No, I think that covers my main question for now. Thank you.
+[1:34-1:37] John: Awesome. Were you happy with the support you received from me today?
+[1:37-1:39] Diana Jones: I guess so, but I expected more.
+[1:39-1:43] John: You're welcome, Diana Jones. Thank you for calling Symbol Telecom. Have a great day.
+[1:43-1:44] Diana Jones: Goodbye.","Diana Jones called Symbol Telecom to complain about slow internet speeds, despite paying for a 50 megabits per second plan. She had already tried rebooting her router. The agent, John, offered to run diagnostics, schedule a technician visit, or explore SLA clauses. They agreed to try more troubleshooting steps. The customer was not fully satisfied with the support.","internet speed, 50 megabits per second, Symbol Telecom, troubleshooting, SLA clause, reboot router, technician visit, subscriber key, diagnostics, service plan","Mixed. The customer expressed frustration with the service and indicated that she ""expected more"" despite the agent's attempts to assist.","The agent suggested running diagnostics, scheduling a technician visit, or exploring SLA clauses related to sustained underperformance.","Continue troubleshooting steps with the customer to resolve the slow internet speed issue., Monitor the customer's internet speed after troubleshooting to ensure the issue is resolved., If troubleshooting is unsuccessful, schedule a technician visit., Review the customer's account for any applicable SLA clauses regarding sustained underperformance.",,,
+gs://aj1-test/generated_contract_audio/Karen_Wilson_VuNeIO381qKe6kBdwT7wh7MyZCcW5noWxrb2Q_John_20250603_183726.mp3,VuNeIO381qKe6kBdwT7wh7MyZCcW5noWxrb2Q,John,"[0:00-0:05] John: Hello Karen Wilson, thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:05-0:17] Karen Wilson: Yes, my subscriber key is Vunio381QKE6KBDWT7WH7MYZCC+W+5Now+RB2+Q=
+[0:17-0:28] John: Thank you, Karen Wilson. I've successfully located your account with subscriber key Vunio381QKE6KBDWT7WH7MYZCC+W+5Now+RB2+Q=. How can I assist you today?
+[0:28-0:43] Karen Wilson: My first three months half price, 12 pounds and 50 pence per month then 25 pounds per month, provided excellent value, as it's due to end. I was proactively calling to see if there are any loyalty offers I could move to.
+[0:43-0:59] John: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month, then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:59-1:02] Karen Wilson: Okay, thank you. I'd appreciate that.
+[1:02-1:12] John: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:12-1:15] Karen Wilson: Yes, tell me about option X.
+[1:15-1:19] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:19-1:22] Karen Wilson: No, I think that covers my main question for now. Thank you.
+[1:22-1:26] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:26-1:28] Karen Wilson: Yes, quite clear.
+[1:28-1:32] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:32-1:35] Karen Wilson: No, I think that covers my main question for now. Thank you.
+[1:35-1:39] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:39-1:41] Karen Wilson: Yes, quite clear.
+[1:41-1:45] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:45-1:48] Karen Wilson: No, I think that covers my main question for now. Thank you.
+[1:48-1:51] John: Awesome. Were you happy with the support you received from me today?
+[1:51-1:53] Karen Wilson: Yes, you've resolved it perfectly.
+[1:53-1:57] John: You're welcome, Karen Wilson. Thank you for calling Symbol Telecom. Have a great day.
+[1:57-1:58] Karen Wilson: Goodbye.","Karen Wilson called Symbol Telecom to inquire about loyalty offers as her initial promotional pricing period was ending. John, the agent, located her account using her subscriber key and identified a couple of new offers for her. The customer was satisfied with the support received.","subscriber key, loyalty offers, promotional pricing, Symbol Telecom, customer service, account details, new offers, option X, Y plan, customer satisfaction",Positive. The customer explicitly stated that the issue was resolved perfectly and expressed gratitude.,The agent offered two options: a new offer for X or a slight upgrade to Y plan for a small additional fee.,"Provide the customer with detailed information about 'Option X' as requested., Ensure the customer receives a follow-up call or email to confirm their choice and finalize the new plan., Document the customer's preference for 'Option X' in their account notes.",,,
+gs://aj1-test/generated_contract_audio/Matthew_Perez_DTaQJeLdUaVZv2YS36LqOntBR4EKwc4cxLgmknfOc_John_20250603_183735.mp3,DTaQJeLdUaVZv2YS36LqOntBR4EKwc4cxLgmknfOc,John,"[0:00-0:05] John: Hello, Matthew Perez, thank you for calling Symbol Telecom. This is John. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:05-0:17] Matthew Perez: Yes, my subscriber key is DTAQJELDUAVZVB2YS36LQONTBR4EKWC4CX+LGMKNFOc equals.
+[0:17-0:27] John: Thank you, Matthew Perez. I've successfully located your account with subscriber key DTAQJELDUAVZVB2YS36LQONTBR4EKWC4CX+LGMKNFOc equals. How can I assist you today?
+[0:27-0:35] Matthew Perez: Why has my bill suddenly gone up? I thought my 10 pounds off monthly for 12 months was for longer. This is a bait and switch.
+[0:35-0:49] John: I can check that for you. Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:49-0:52] Matthew Perez: Okay, thank you. I'd appreciate that.
+[0:52-1:02] John: All right, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:02-1:04] Matthew Perez: Yes, tell me about option X.
+[1:04-1:08] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:08-1:11] Matthew Perez: No, I think that covers my main question for now. Thank you.
+[1:11-1:15] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:15-1:16] Matthew Perez: Yes, quite clear.
+[1:16-1:20] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:20-1:23] Matthew Perez: No, I think that covers my main question for now. Thank you.
+[1:23-1:27] John: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:27-1:28] Matthew Perez: Yes, quite clear.
+[1:28-1:32] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:32-1:35] Matthew Perez: No, I think that covers my main question for now. Thank you.
+[1:35-1:39] John: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Matthew Perez: No, I think that covers my main question for now. Thank you.
+[1:42-1:45] John: Awesome. Were you happy with the support you received from me today?
+[1:45-1:47] Matthew Perez: I guess so, but I expected more.
+[1:47-1:52] John: You're welcome, Matthew Perez. Thank you for calling Symbol Telecom. Have a great day.
+[1:52-1:53] Matthew Perez: Goodbye.","Matthew Perez called Symbol Telecom because his bill increased after a promotional discount expired. He felt it was a bait and switch. The agent, John, offered to check for new promotions and presented two options: offer X or an upgrade to plan Y. Matthew asked to hear more about option X. The customer was not fully satisfied with the support received.","bill increase, promotional discount, subscriber key, Symbol Telecom, new promotions, offer X, plan Y, customer service, bait and switch, service plan","Mixed. The customer expressed dissatisfaction with the bill increase and stated he expected more from the support, indicating a negative sentiment despite a seemingly neutral closing.",The agent offered to check for new promotions and presented two options: offer X or an upgrade to plan Y.,"Provide the customer with detailed information about offer X., Review customer feedback regarding expectations of support and identify areas for improvement., Proactively notify customers about expiring promotions to avoid surprise bill increases.",,,
+gs://aj1-test/generated_contract_audio/Anthony_Lee_rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg_Olivia_20250603_183620.mp3,rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg,Olivia,"[0:00-0:05] Olivia: Hello, Anthony Lee. Thank you for calling Symbol Telecom. This is Olivia. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:05-0:18] Anthony: Yes, my subscriber key is RJJL7RF9URML8983XABE74J50OXSC7KQLJG74FWGBEG equals.
+[0:18-0:28] Olivia: Thank you. Anthony Lee, I've successfully located your account with subscriber key RJJL7RF9URML8983XABE74J50OXSC7KQLJG74FWGBEG equals. How can I assist you today?
+[0:28-0:41] Anthony: I'm considering my options and wanted to understand what the early termination fee would be if I were to cancel my 36 months contract before the 5th of November 2027. My current plan is the Symbol Standard plan.
+[0:41-0:56] Olivia: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your 36 months term.
+[0:56-1:02] Anthony: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:02-1:13] Olivia: That's a good way to estimate it. Yes, it would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:13-1:19] Anthony: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:19-1:25] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:25-1:29] Anthony: No, I think that covers my main question for now. Thank you.
+[1:29-1:34] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:34-1:36] Anthony: Yes, quite clear.
+[1:36-1:41] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:41-1:45] Anthony: No, I think that covers my main question for now. Thank you.
+[1:45-1:50] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:50-1:52] Anthony: Yes, quite clear.
+[1:52-1:57] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:57-2:01] Anthony: No, I think that covers my main question for now. Thank you.
+[2:01-2:07] Olivia: Great. So, on a scale of one to super happy, how did I do today in helping you out?
+[2:07-2:10] Anthony: Yes, I'm satisfied with that outcome.
+[2:10-2:15] Olivia: You're welcome, Anthony Lee. Thank you for calling Symbol Telecom. Have a great day.
+[2:15-2:16] Anthony: Goodbye.","Anthony Lee called Symbol Telecom to inquire about the early termination fee for his 36-month contract, which is the Symbol Standard plan. Olivia clarified that the fee is calculated as 50% of the remaining monthly charges or 50 pounds. Anthony was satisfied with the explanation and is currently exploring his options.","early termination fee, subscriber key, Symbol Telecom, contract, monthly charges, Symbol Standard plan, customer service, cancellation, options, clarification",Neutral,The agent clarified the early termination fee calculation based on the customer's contract terms.,"",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Williams_GVnmyks2FcWKxTKw4HrzViunnLjx9WtJqwU7uCv9us_Olivia_20250603_183700.mp3,GVnmyks2FcWKxTKw4HrzViunnLjx9WtJqwU7uCv9us,Olivia,"[0:00-0:07] Olivia: Hello, Beatrice Williams. Thank you for calling Symbol Telecom. This is Olivia. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:07-0:19] Beatrice Williams: Yes, my subscriber key is: GBNMYKS2FCWKXTKW4HERSVONLEE9WTJQWU7UCV9USEQUALS.
+[0:19-0:29] Olivia: Thank you, Beatrice Williams. I've successfully located your account with subscriber key GBNMYKS2FCWKXTKW4HERSVONLEE9WTJQWU7UCV9USEQUALS. How can I assist you today?
+[0:29-0:42] Beatrice Williams: I'm considering my options and wanted to understand what the early termination fee would be if I were to cancel my 36 months contract before the 10th of January 2026. My current plan is the Symbol Standard plan.
+[0:42-0:58] Olivia: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your 36 months term.
+[0:58-1:04] Beatrice Williams: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:04-1:14] Olivia: That's a good way to estimate it. Yes, it would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:14-1:19] Beatrice Williams: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:19-1:24] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:24-1:27] Beatrice Williams: No, I think that covers my main question for now. Thank you.
+[1:27-1:32] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:32-1:34] Beatrice Williams: Yes, quite clear.
+[1:34-1:39] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Beatrice Williams: No, I think that covers my main question for now. Thank you.
+[1:42-1:47] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:47-1:49] Beatrice Williams: Yes, quite clear.
+[1:49-1:54] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:54-1:57] Beatrice Williams: No, I think that covers my main question for now. Thank you.
+[1:57-2:03] Olivia: Great. So, on a scale of one to super happy, how did I do today in helping you out?
+[2:03-2:06] Beatrice Williams: Yes, thank you. That was very helpful.
+[2:06-2:11] Olivia: You're welcome, Beatrice Williams. Thank you for calling Symbol Telecom. Have a great day.
+[2:11-2:12] Beatrice Williams: Goodbye.","Beatrice Williams called Symbol Telecom to inquire about the early termination fee for her 36-month contract, specifically if she were to cancel before January 10, 2026. Olivia, the agent, explained the fee calculation based on remaining monthly charges or a fixed amount. Beatrice was satisfied with the explanation and did not require a precise calculation at this time.","early termination fee, 36-month contract, Symbol Telecom, subscriber key, Symbol Standard plan, cancellation, monthly charges, Beatrice Williams, Olivia, customer service",Positive,"The agent clarified the early termination fee calculation based on the customer's contract terms, explaining that it's either 50% of the remaining monthly charges or a fixed amount of 50 pounds, whichever is greater.","No immediate action required as the customer was only exploring options., Ensure the early termination fee calculation method is clearly documented and easily accessible for agents., Monitor customer inquiries regarding early termination fees to identify potential areas for improvement in contract clarity.",,,
+gs://aj1-test/generated_contract_audio/Charles_Brown_DTaQJeLdUaVZv2YS36LqOntBR4EKwc4cxLgmknfOc_Olivia_20250603_183702.mp3,DTaQJeLdUaVZv2YS36LqOntBR4EKwc4cxLgmknfOc,Olivia,"[0:00-0:09] Olivia: Hello Charles Brown. Thank you for calling Symbol Telecom. This is Olivia. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:09-0:20] Charles Brown: Yes, my subscriber key is DTAQJELDUAVZVB2YS36LQONTBR4EKWC4CX+LGMKNFOC=
+[0:20-0:31] Olivia: Thank you, Charles Brown. I've successfully located your account with subscriber key DTAQJELDUAVZVB2YS36LQONTBR4EKWC4CX+LGMKNFOC equals. How can I assist you today?
+[0:31-0:39] Charles Brown: This is ridiculous. I'm paying for 50 megabits per second on my Symbol Standard plan and it's crawling. What are you going to do about this?
+[0:39-0:49] Olivia: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:49-0:54] Charles Brown: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:54-1:11] Olivia: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:11-1:15] Charles Brown: Let's try some troubleshooting steps first. What's next?
+[1:15-1:19] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:19-1:22] Charles Brown: No, I think that covers my main question for now. Thank you.
+[1:22-1:26] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:26-1:27] Charles Brown: Yes, quite clear.
+[1:27-1:31] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:31-1:34] Charles Brown: No, I think that covers my main question for now. Thank you.
+[1:34-1:38] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:38-1:39] Charles Brown: Yes, quite clear.
+[1:39-1:43] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:43-1:46] Charles Brown: No, I think that covers my main question for now. Thank you.
+[1:46-1:51] Olivia: Great. So, on a scale of one to super happy, how did I do today in helping you out?
+[1:51-1:55] Charles Brown: Honestly, not really. I still feel the issue isn't fully resolved.
+[1:55-2:05] Olivia: I understand and I apologize if we haven't met your expectations fully today. I've noted your feedback. Is there a specific part you'd like me to revisit or document for further review?
+[2:05-2:09] Charles Brown: No, that's okay for now. I'll think about it. Thanks.
+[2:09-2:14] Olivia: You're welcome, Charles Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:14-2:15] Charles Brown: Goodbye.","Charles Brown called Symbol Telecom to complain about slow internet speeds on his 50 megabits per second plan. He had already tried rebooting his router. The agent, Olivia, checked the line and found no immediate issues. She offered further troubleshooting steps or a technician visit. Charles opted for troubleshooting steps. The customer was not satisfied with the resolution.","internet speed, 50 megabits per second, Symbol Telecom, troubleshooting, subscriber key, router reboot, network issues, technician visit, SLA clause, customer feedback",Negative. The customer explicitly stated that the issue was not fully resolved and rated the agent's help poorly.,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit.","Escalate the issue to a network technician for further investigation of potential network-side problems affecting the customer's internet speed., Document the customer's feedback regarding the unresolved issue and the agent's performance., Follow up with the customer to provide updates on the investigation and potential solutions., Review the SLA clause regarding sustained underperformance and determine if the customer is eligible for any compensation or service adjustments., Provide additional training to agents on effectively troubleshooting internet speed issues and managing customer expectations.",,,
+gs://aj1-test/generated_contract_audio/Karen_Miller_fngQWbdFPiwPcW2huq0KnwMgTT0I4yDJUG0PNQ_Olivia_20250603_183721.mp3,fngQWbdFPiwPcW2huq0KnwMgTT0I4yDJUG0PNQ,Olivia,"[0:00-0:08] Olivia: Hello, Karen Miller. Thank you for calling Symbol Telecom. This is Olivia. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:08-0:19] Karen Miller: Yes, my subscriber key is FNG+Q+WBDfPIWPCW2hoo Q0noMGTT0I4YDJUG0PNQ equals.
+[0:19-0:29] Olivia: Thank you, Karen Miller. I've successfully located your account with subscriber key FNG+Q+WBDfPIWPCW2hoo Q0noMGTT0I4YDJUG0PNQ equals. How can I assist you today?
+[0:29-0:38] Karen Miller: I'm generally happy, but I've run some speed tests and my 50 megabits per second seems to be underperforming slightly. Can we check if there's an issue?
+[0:38-0:48] Olivia: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:48-0:52] Karen Miller: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:52-1:08] Olivia: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:08-1:11] Karen Miller: Let's try some troubleshooting steps first. What's next?
+[1:11-1:16] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:16-1:19] Karen Miller: No, I think that covers my main question for now. Thank you.
+[1:19-1:23] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:23-1:24] Karen Miller: Yes, quite clear.
+[1:24-1:28] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:28-1:31] Karen Miller: No, I think that covers my main question for now. Thank you.
+[1:31-1:34] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:34-1:35] Karen Miller: Yes, quite clear.
+[1:35-1:39] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Karen Miller: No, I think that covers my main question for now. Thank you.
+[1:42-1:47] Olivia: Great. So, on a scale of one to super happy, how did I do today in helping you out?
+[1:47-1:50] Karen Miller: Absolutely, fantastic service. Thank you.
+[1:50-1:54] Olivia: You're welcome, Karen Miller. Thank you for calling Symbol Telecom. Have a great day.
+[1:54-1:55] Karen Miller: Goodbye.","Karen Miller called Symbol Telecom to report that her 50 megabits per second internet speed was underperforming. She had already tried rebooting her router. The agent, Olivia, checked the line and found no immediate issues. Olivia offered to troubleshoot further, schedule a technician visit, or discuss the SLA clause regarding sustained underperformance. Karen chose to try further troubleshooting steps first. Olivia asked if there was anything else she could clarify and confirmed that Karen was clear on the details of her service plan. Karen expressed satisfaction with the service.","internet speed, underperforming, 50 megabits per second, troubleshooting, reboot router, SLA clause, technician visit, subscriber key, Symbol Telecom, diagnostics",Positive. Karen expressed satisfaction with the service provided by Olivia.,"Olivia offered to run diagnostics, troubleshoot further, schedule a technician visit, or discuss the SLA clause regarding sustained underperformance.","Provide Karen Miller with detailed troubleshooting steps to attempt., Document the reported speed issue and troubleshooting steps taken in Karen Miller's account., If troubleshooting is unsuccessful, schedule a technician visit for Karen Miller.",,,
+gs://aj1-test/generated_contract_audio/Mary_Lewis_N31BSmbjvy6e5eXlohXVGFrjpLoZ64YX3weIp4ZJk0_Olivia_20250603_183733.mp3,N31BSmbjvy6e5eXlohXVGFrjpLoZ64YX3weIp4ZJk0,Olivia,"[0:00-0:09] Olivia: Hello, Mary Lewis. Thank you for calling Symbol Telecom. This is Olivia. To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:09-0:26] Mary Lewis: Yes, my subscriber key is in 31 BSM BJ plus VY 6E5 XLOX BGFRJ PLOZ 64 YX3 VIP 4ZJK0 equals.
+[0:26-0:38] Olivia: Thank you, Mary Lewis. I've successfully located your account with subscriber key N31BSMBJ+VY6E5XLOXBGFRJPLOZ64YX3VIP4ZJK0 equals. How can I assist you today?
+[0:38-0:54] Mary Lewis: I'm reviewing my finances and while I like the Symbol Standard plan, I need to understand the early termination conditions, just in case. The fee is based on early termination fee calculated as 50% of remaining, right?
+[0:54-1:13] Olivia: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your 24 months term.
+[1:13-1:21] Mary Lewis: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:21-1:34] Olivia: That's a good way to estimate it. Yes, it would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:34-1:41] Mary Lewis: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:41-1:49] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:49-1:53] Mary Lewis: No, I think that covers my main question for now. Thank you.
+[1:53-1:59] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:59-2:01] Mary Lewis: Yes, quite clear.
+[2:01-2:09] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:09-2:13] Mary Lewis: No, I think that covers my main question for now. Thank you.
+[2:13-2:19] Olivia: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:19-2:21] Mary Lewis: Yes, quite clear.
+[2:21-2:29] Olivia: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:29-2:33] Mary Lewis: No, I think that covers my main question for now. Thank you.
+[2:33-2:41] Olivia: Great. So, on a scale of one to super happy, how did I do today in helping you out?
+[2:41-2:44] Mary Lewis: Yes, you've resolved it perfectly.
+[2:44-2:51] Olivia: You're welcome, Mary Lewis. Thank you for calling Symbol Telecom. Have a great day.
+[2:51-2:52] Mary Lewis: Goodbye.","Mary Lewis called Symbol Telecom to inquire about the early termination conditions of her Symbol Standard plan. Olivia, the agent, clarified that the early termination fee is calculated as 50% of the remaining monthly charges or 50 pounds, based on the remaining months in her 24-month term. Mary Lewis was satisfied with the explanation and had no further questions.","early termination fee, Symbol Telecom, subscriber key, monthly charges, 24-month term, service plan, cancellation, customer service",Positive,The agent clarified the early termination fee calculation based on the customer's contract and offered to calculate the precise amount if the customer was considering cancellation.,"",,,
+gs://aj1-test/generated_contract_audio/Diana_Brown_wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw_Sarah_20250528_044328.mp3,wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw,Sarah,"[0:00-0:12] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Diana Brown.
+[0:12-0:19] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:19-0:29] Customer: Yes, my subscriber key is W+LkYN4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=
+[0:29-0:40] Sarah: Thank you, Diana Brown. I've successfully located your account with subscriber key W+LkYN4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=. How can I assist you today?
+[0:40-0:56] Customer: My last bill was a bit higher than usual. I believe my 10 pounds off monthly for 12 months on the Symbol Fiber Fast 100 megabits per second might have expired. Can you check and see if there are any new offers available?
+[0:56-0:58] Sarah: I can check that for you.
+[0:58-1:13] Sarah: Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:13-1:17] Customer: Okay, thank you. I'd appreciate that.
+[1:17-1:29] Sarah: Alright, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:29-1:32] Customer: Yes, tell me about option X.
+[1:32-1:38] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:38-1:42] Customer: No, I think that covers my main question for now. Thank you.
+[1:42-1:47] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:47-1:49] Customer: Yes, quite clear.
+[1:49-1:55] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:55-1:59] Customer: No, I think that covers my main question for now. Thank you.
+[1:59-2:04] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:04-2:06] Customer: Yes, quite clear.
+[2:06-2:12] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:12-2:16] Customer: No, I think that covers my main question for now. Thank you.
+[2:16-2:25] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:25-2:28] Customer: Yes, thank you. That was very helpful.
+[2:28-2:34] Sarah: You're welcome, Diana Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:34-2:35] Customer: Goodbye.","Diana Brown called Symbol Telecom because her bill was higher than usual, suspecting that her 10 pounds off monthly discount for 12 months had expired. Sarah confirmed the expiration and offered two new options: offer X and an upgrade to plan Y. The customer requested more information about option X. The call ended with the customer expressing satisfaction with the service.","subscriber key, bill, discount, promotion, Symbol Telecom, fiber fast, 10 pounds off, option X, plan Y, expired",Positive,The agent confirmed the expiration of the customer's discount and offered two new options: offer X and an upgrade to plan Y.,"Provide the customer with detailed information about option X., Follow up with the customer to see if they want to proceed with option X or plan Y upgrade., Update the customer's account with the chosen plan.",,,
+gs://aj1-test/generated_contract_audio/Anthony_Anderson_Jir40FqzhwBbuzOJ5d7Ei9LDjNDmCXcvwBZJtUda0_Sarah_20250603_183617.mp3,Jir40FqzhwBbuzOJ5d7Ei9LDjNDmCXcvwBZJtUda0,Sarah,"[0:00-0:09] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Anthony Anderson?
+[0:09-0:15] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:15-0:26] Anthony Anderson: Yes, my subscriber key is jur40fqzhwbbuzoj5d7e+i9ldjndmcxcbwzjtuda0equals.
+[0:26-0:37] Sarah: Thank you, Anthony Anderson. I've successfully located your account with subscriber key jur40fqzhwbbuzoj5d7e+i9ldjndmcxcbwzjtuda0equals. How can I assist you today?
+[0:37-0:46] Anthony Anderson: I've noticed my internet speeds for my Symbol Standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:46-0:56] Sarah: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:56-1:01] Anthony Anderson: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:01-1:18] Sarah: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained interperformance if this continues.
+[1:18-1:21] Anthony Anderson: Let's try some troubleshooting steps first. What's next?
+[1:21-1:26] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:26-1:29] Anthony Anderson: No, I think that covers my main question for now. Thank you.
+[1:29-1:33] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:33-1:34] Anthony Anderson: Yes, quite clear.
+[1:34-1:39] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Anthony Anderson: No, I think that covers my main question for now. Thank you.
+[1:42-1:46] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:46-1:47] Anthony Anderson: Yes, quite clear.
+[1:47-1:52] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:52-1:55] Anthony Anderson: No, I think that covers my main question for now. Thank you.
+[1:55-2:03] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:03-2:06] Anthony Anderson: Yes, I'm satisfied with that outcome.
+[2:06-2:11] Sarah: You're welcome, Anthony Anderson. Thank you for calling Symbol Telecom. Have a great day.
+[2:11-2:12] Anthony Anderson: Goodbye.","Anthony Anderson contacted Symbol Telecom to report slower than expected internet speeds on his Symbol Standard plan. He expected 50 megabits per second. He had already rebooted his router. The agent, Sarah, checked the network side and found no immediate issues. She offered further troubleshooting steps or a technician visit. Anthony chose to try troubleshooting steps first. The call ended with a satisfaction check, which the customer passed.","internet speed, Symbol Telecom, troubleshooting, subscriber key, 50 megabits per second, router reboot, SLA clause, technician visit, Symbol Standard plan, network issues",Neutral,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit.","Provide Anthony Anderson with detailed troubleshooting steps to improve his internet speed., Monitor Anthony Anderson's internet speed after troubleshooting to ensure the issue is resolved., If troubleshooting fails, schedule a technician visit for Anthony Anderson.",,,
+gs://aj1-test/generated_contract_audio/Anthony_Anderson_Jir40FqzhwBbuzOJ5d7Ei9LDjNDmCXcvwBZJtUda0_Sarah_20250603_183640.mp3,Jir40FqzhwBbuzOJ5d7Ei9LDjNDmCXcvwBZJtUda0,Sarah,"[0:00-0:08] Sarah: Thank you for reaching Simple Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Anthony Anderson?
+[0:08-0:13] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:13-0:23] Anthony Anderson: Yes, my subscriber key is Jur40FQZHWBBuzzOJ5D7E+I9L DJNDMCXCVWBZJTUDA0=
+[0:23-0:34] Sarah: Thank you, Anthony Anderson. I've successfully located your account with subscriber key Jur40FQZHWBBuzzOJ5D7E+I9L DJNDMCXCVWBZJTUDA0=. How can I assist you today?
+[0:34-0:49] Anthony Anderson: My first three months half price, 12 pounds and 50 pence per month then 25 pounds per month, provided excellent value. As it's due to end, I was proactively calling to see if there are any loyalty offers I could move to.
+[0:49-1:05] Sarah: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:05-1:08] Anthony Anderson: Okay, thank you. I'd appreciate that.
+[1:08-1:18] Sarah: Alright, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:18-1:21] Anthony Anderson: Yes, tell me about option X.
+[1:21-1:26] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:26-1:29] Anthony Anderson: No, I think that covers my main question for now, thank you.
+[1:29-1:33] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:33-1:35] Anthony Anderson: Yes, quite clear.
+[1:35-1:39] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:39-1:42] Anthony Anderson: No, I think that covers my main question for now, thank you.
+[1:42-1:46] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:46-1:48] Anthony Anderson: Yes, quite clear.
+[1:48-1:52] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:52-1:55] Anthony Anderson: No, I think that covers my main question for now, thank you.
+[1:55-2:02] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:02-2:04] Anthony Anderson: Yes, you've resolved it perfectly.
+[2:04-2:08] Sarah: You're welcome, Anthony Anderson. Thank you for calling Simple Telecom. Have a great day.
+[2:08-2:09] Anthony Anderson: Goodbye.","Anthony Anderson called Simple Telecom to inquire about loyalty offers as his initial promotional pricing was ending. Sarah, the agent, located his account using his subscriber key and presented him with two new options, X and Y. The customer was satisfied with the information provided and the call was resolved.","loyalty offers, promotional pricing, subscriber key, account details, new offers, plan upgrade, customer satisfaction, Simple Telecom, option X, option Y",Positive. The customer explicitly stated that the issue was resolved perfectly and thanked the agent.,"The agent offered two new options, X and Y, as potential loyalty offers to replace the customer's expiring promotional pricing.","Follow up with Anthony Anderson to see if he wants to proceed with option X or Y., Ensure the details of options X and Y are clearly documented for future reference., Monitor customer satisfaction scores related to promotional pricing transitions.",,,
+gs://aj1-test/generated_contract_audio/Arthur_Smith_wXYGaC3Xby4NZqC1o8bG0LWezgBIgbTMuOv834QE_Sarah_20250603_183650.mp3,wXYGaC3Xby4NZqC1o8bG0LWezgBIgbTMuOv834QE,Sarah,"[0:00-0:05] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Arthur Smith?
+[0:05-0:09] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:09-0:18] Arthur Smith: Yes, my subscriber key is Wexiga C3XBY4NZ+QC108BG0L Wes Big BTMU+OV834QE equals.
+[0:18-0:27] Sarah: Thank you, Arthur Smith. I've successfully located your account with subscriber key Wexiga C3XBY4NZ+QC108BG0L Wes Big BTMU+OV834QE equals. How can I assist you today?
+[0:27-0:37] Arthur Smith: My last bill was a bit higher than usual. I believe my 10 pounds off monthly for 12 months on the Symbol Standard plan might have expired. Can you check and see if there are any new offers available?
+[0:37-0:48] Sarah: I can check that for you. Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[0:48-0:51] Arthur Smith: Okay, thank you. I'd appreciate that.
+[0:51-0:58] Sarah: Alright, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[0:58-1:00] Arthur Smith: Yes, tell me about option X.
+[1:00-1:04] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:04-1:07] Arthur Smith: No, I think that covers my main question for now, thank you.
+[1:07-1:11] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:11-1:12] Arthur Smith: Yes, quite clear.
+[1:12-1:16] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:16-1:19] Arthur Smith: No, I think that covers my main question for now, thank you.
+[1:19-1:23] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:23-1:24] Arthur Smith: Yes, quite clear.
+[1:24-1:28] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:28-1:31] Arthur Smith: No, I think that covers my main question for now, thank you.
+[1:31-1:37] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[1:37-1:38] Arthur Smith: You've been great. Thanks.
+[1:38-1:42] Sarah: You're welcome, Arthur Smith. Thank you for calling Symbol Telecom. Have a great day.
+[1:42-1:42] Arthur Smith: Goodbye.","Arthur Smith called Symbol Telecom because his monthly discount of 10 pounds had expired, causing his bill to be higher than usual. He inquired about new offers. Sarah, the agent, found two options for him: offer X and an upgrade to plan Y. Arthur asked to hear more about option X. The call ended with Arthur expressing satisfaction with the service.","Symbol Telecom, subscriber key, expired discount, monthly bill, new offers, plan X, plan Y, customer service, Arthur Smith, Sarah",Positive,The agent identified that the customer's discount had expired and offered two alternative options: a new offer X and an upgrade to plan Y.,"Provide Arthur Smith with detailed information about offer X., Ensure the customer's account is updated with the chosen plan., Monitor customer satisfaction with the new plan.",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Brown_dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE_Sarah_20250603_183653.mp3,dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE,Sarah,"[0:00-0:09] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Beatrice Brown?
+[0:09-0:15] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:15-0:27] Customer: Yes, my subscriber key is DQNFTCLRP43 meters 3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals.
+[0:27-0:39] Sarah: Thank you, Beatrice Brown. I've successfully located your account with subscriber key DQNFTCLRP43 meters 3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals. How can I assist you today?
+[0:39-0:49] Customer: I'm generally happy, but I've run some speed tests and my 100 megabits per second ultrafast seems to be underperforming slightly. Can we check if there's an issue?
+[0:49-1:00] Sarah: I'm sorry to hear you're experiencing issues with your 100 megabits per second ultrafast speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[1:00-1:05] Customer: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:05-1:22] Sarah: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:22-1:25] Customer: Let's try some troubleshooting steps first. What's next?
+[1:25-1:30] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:30-1:33] Customer: No, I think that covers my main question for now. Thank you.
+[1:33-1:37] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:37-1:38] Customer: Yes, quite clear.
+[1:38-1:43] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:43-1:46] Customer: No, I think that covers my main question for now. Thank you.
+[1:46-1:50] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:50-1:51] Customer: Yes, quite clear.
+[1:51-1:58] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[1:58-2:00] Customer: Couldn't be happier. Thanks.
+[2:00-2:06] Sarah: You're welcome, Beatrice Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:06-2:07] Customer: Goodbye.","Beatrice Brown called Symbol Telecom to report that her 100 megabits per second ultrafast internet service was underperforming. She had already tried rebooting her router. The agent, Sarah, checked the line and found no immediate issues. They agreed to try further troubleshooting steps. The customer was satisfied with the service provided.","Symbol Telecom, ultrafast internet, underperforming, speed test, troubleshooting, subscriber key, reboot router, diagnostics, SLA clause, technician visit",Positive. The customer explicitly stated they 'Couldn't be happier' with the service provided.,"The agent offered to run diagnostics, suggested further troubleshooting steps, and offered to schedule a technician visit. She also mentioned a possible SLA clause.","Guide the customer through additional troubleshooting steps to resolve the internet speed issue., If troubleshooting is unsuccessful, schedule a technician visit to investigate the issue further., Review the customer's account for any applicable SLA clauses related to sustained underperformance.",,,
+gs://aj1-test/generated_contract_audio/Beatrice_Jones_rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg_Sarah_20250603_183656.mp3,rJjl7rF9URml8983XABe74J50OxSc7Kqljg74fwgbEg,Sarah,"[0:00-0:09] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today?
+[0:09-0:09] Sarah: Beatrice Jones.
+[0:10-0:16] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:17-0:30] Beatrice Jones: Yes, my subscriber key is RJJL7RF9URML8983XABE74J50OXSC7KQLJG74FWGBEG=
+[0:30-0:42] Sarah: Thank you, Beatrice Jones. I've successfully located your account with subscriber key RJJL7RF9URML8983XABE74J50OXSC7KQLJG74FWGBEG=. How can I assist you today?
+[0:42-0:51] Beatrice Jones: I've noticed my internet speeds for my Symbol Standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:51-1:02] Sarah: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[1:02-1:08] Beatrice Jones: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:08-1:27] Sarah: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:27-1:31] Beatrice Jones: Let's try some troubleshooting steps first. What's next?
+[1:31-1:36] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:36-1:40] Beatrice Jones: No, I think that covers my main question for now. Thank you.
+[1:40-1:45] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:45-1:47] Beatrice Jones: Yes, quite clear.
+[1:47-1:52] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:52-1:56] Beatrice Jones: No, I think that covers my main question for now. Thank you.
+[1:56-2:01] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:01-2:03] Beatrice Jones: Yes, quite clear.
+[2:03-2:08] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:08-2:12] Beatrice Jones: No, I think that covers my main question for now. Thank you.
+[2:12-2:20] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:20-2:22] Beatrice Jones: You've been great. Thanks.
+[2:22-2:28] Sarah: You're welcome, Beatrice Jones. Thank you for calling Symbol Telecom. Have a great day.
+[2:28-2:29] Beatrice Jones: Goodbye.","Beatrice Jones called Symbol Telecom to report slower than expected internet speeds (50 megabits per second) on her Symbol Standard plan. She had already tried rebooting her router. The agent, Sarah, checked the line and found no immediate network issues. Sarah offered further troubleshooting steps or a technician visit, mentioning a potential SLA clause for sustained underperformance. Beatrice opted for troubleshooting steps first. The call ended with a satisfaction check, which Beatrice responded positively to.","internet speed, Symbol Telecom, subscriber key, troubleshooting, 50 megabits per second, SLA clause, router reboot, network issues, technician visit, Symbol Standard plan",Positive. The customer expresses satisfaction with the agent's handling of the query.,"The agent offered initial diagnostics, further troubleshooting steps, or scheduling a technician visit, also mentioning a potential SLA clause.","Provide Beatrice Jones with detailed troubleshooting steps to attempt., Monitor Beatrice Jones's internet speed and performance after troubleshooting., If troubleshooting fails, schedule a technician visit for Beatrice Jones., Review the SLA clause regarding sustained underperformance for Beatrice Jones's account.",,,
+gs://aj1-test/generated_contract_audio/Charles_Williams_7602uEOryPMTscGjWaHyMybMGQR1uLW1W3kJr0iRANs_Sarah_20250603_183708.mp3,7602uEOryPMTscGjWaHyMybMGQR1uLW1W3kJr0iRANs,Sarah,"[0:00-0:08] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Charles Williams?
+[0:08-0:14] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:14-0:26] Charles Williams: Yes, my subscriber key is 7602UEORYPMTSCGJWAHYMYBMGQR1ULW1W3KJR0rons equals.
+[0:26-0:36] Sarah: Thank you, Charles Williams. I've successfully located your account with subscriber key 7602UEORYPMTSCGJWAHYMYBMGQR1ULW1W3KJR0rons equals. How can I assist you today?
+[0:36-0:44] Charles Williams: I've noticed my internet speeds for my Symbol standard plan seem a bit slower than the 50 megabits per second I expect. Could we look into that?
+[0:44-0:53] Sarah: I'm sorry to hear you're experiencing issues with your 50 megabits per second speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[0:53-0:58] Charles Williams: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[0:58-1:14] Sarah: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained interperformance if this continues.
+[1:14-1:17] Charles Williams: Let's try some troubleshooting steps first. What's next?
+[1:17-1:23] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:23-1:26] Charles Williams: No, I think that covers my main question for now. Thank you.
+[1:26-1:30] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:30-1:32] Charles Williams: Yes, quite clear.
+[1:32-1:38] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:38-1:41] Charles Williams: No, I think that covers my main question for now. Thank you.
+[1:41-1:45] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:45-1:47] Charles Williams: Yes, quite clear.
+[1:47-1:53] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:53-1:56] Charles Williams: No, I think that covers my main question for now. Thank you.
+[1:56-2:05] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:05-2:08] Charles Williams: Yes, I'm satisfied with that outcome.
+[2:08-2:13] Sarah: You're welcome, Charles Williams. Thank you for calling Symbol Telecom. Have a great day.
+[2:13-2:14] Charles Williams: Goodbye.","Charles Williams called Symbol Telecom to report slower than expected internet speeds (below 50 Mbps) on his standard plan. He had already tried rebooting his router. The agent, Sarah, checked the line and found no immediate network issues. She offered further troubleshooting steps or scheduling a technician visit. Charles opted for troubleshooting steps first. The call ended with Charles expressing satisfaction with the service provided.","internet speed, slow internet, troubleshooting, subscriber key, Symbol Telecom, 50 Mbps, router reboot, SLA clause, technician visit, network issues",Positive,"The agent offered to run diagnostics, suggested further troubleshooting steps, or schedule a technician visit to address the customer's slow internet speed issue.","Provide Charles Williams with the next troubleshooting steps to try for his internet speed issue., Monitor Charles Williams' internet speed after troubleshooting to ensure the issue is resolved.",,,
+gs://aj1-test/generated_contract_audio/Diana_Brown_wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw_Sarah_20250528_044328.mp3,wLkYNn4yVmpzBW3MiEzUyXSKCXUhLoKBj0r4DJuw,Sarah,"[0:00-0:11] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Diana Brown.
+[0:11-0:17] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:17-0:27] Customer: Yes, my subscriber key is W+LkYN4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=.
+[0:27-0:39] Sarah: Thank you, Diana Brown. I've successfully located your account with subscriber key W+LkYN4yVmpzBW3+MiEzUyXSKCXUhLo/KBj0r4DJuw=. How can I assist you today?
+[0:39-0:53] Customer: My last bill was a bit higher than usual. I believe my 10 pounds off monthly for 12 months on the Symbol Fiber Fast 100 megabits per second might have expired. Can you check and see if there are any new offers available?
+[0:53-0:55] Sarah: I can check that for you.
+[0:55-1:09] Sarah: Yes, it looks like your 10 pounds off monthly for 12 months recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:09-1:12] Customer: Okay, thank you. I'd appreciate that.
+[1:12-1:23] Sarah: Alright, I have found a couple of options. We have a new offer for X, or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:23-1:26] Customer: Yes, tell me about option X.
+[1:26-1:31] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:31-1:34] Customer: No, I think that covers my main question for now. Thank you.
+[1:34-1:38] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:38-1:40] Customer: Yes, quite clear.
+[1:40-1:45] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:45-1:48] Customer: No, I think that covers my main question for now. Thank you.
+[1:48-1:52] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:52-1:54] Customer: Yes, quite clear.
+[1:54-1:59] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:59-2:02] Customer: No, I think that covers my main question for now. Thank you.
+[2:02-2:10] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:10-2:13] Customer: Yes, thank you. That was very helpful.
+[2:13-2:18] Sarah: You're welcome, Diana Brown. Thank you for calling Symbol Telecom. Have a great day.
+[2:18-2:19] Customer: Goodbye.","Diana Brown called Symbol Telecom because her promotional discount of 10 pounds off monthly for 12 months had expired, causing her bill to be higher than usual. She wanted to know if there were any new offers available. Sarah, the agent, confirmed the expiration and presented two new options: offer X and an upgrade to plan Y. The customer requested more information about option X. The customer was satisfied with the service.","Symbol Telecom, subscriber key, expired discount, new offers, option X, service plan, Diana Brown, Sarah, customer service, satisfaction",Positive,"The agent offered two new options to the customer: offer X and an upgrade to plan Y, after confirming the expiration of the previous discount.","Provide the customer with detailed information about option X., Follow up with the customer to see if they want to proceed with option X or plan Y upgrade., Ensure the customer's account is updated with the chosen option.",,,
+gs://aj1-test/generated_contract_audio/Karen_Moore_7602uEOryPMTscGjWaHyMybMGQR1uLW1W3kJr0iRANs_Sarah_20250603_183724.mp3,7602uEOryPMTscGjWaHyMybMGQR1uLW1W3kJr0iRANs,Sarah,"[0:00-0:09] Sarah: Thank you for reaching Simple Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Karen Moore?
+[0:09-0:15] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:15-0:26] Karen Moore: Yes, my subscriber key is 7602UEORYPMTSCGJWAHYMYBMGQR1ULW1W3KJR0rons equals.
+[0:26-0:38] Sarah: Thank you, Karen Moore. I've successfully located your account with subscriber key 7602UEORYPMTSCGJWAHYMYBMGQR1ULW1W3KJR0rons equals. How can I assist you today?
+[0:38-0:55] Karen Moore: My first three months half price, 12 pounds and 50 pence per month then 25 pounds per month, provided excellent value. As it's due to end, I was proactively calling to see if there are any loyalty offers I could move to.
+[0:55-1:14] Sarah: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:14-1:18] Karen Moore: Okay, thank you. I'd appreciate that.
+[1:18-1:29] Sarah: Alright, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:29-1:32] Karen Moore: Yes, tell me about option X.
+[1:32-1:37] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:37-1:41] Karen Moore: No, I think that covers my main question for now. Thank you.
+[1:41-1:46] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:46-1:48] Karen Moore: Yes, quite clear.
+[1:48-1:53] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:53-1:57] Karen Moore: No, I think that covers my main question for now. Thank you.
+[1:57-2:02] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:02-2:04] Karen Moore: Yes, quite clear.
+[2:04-2:09] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:09-2:13] Karen Moore: No, I think that covers my main question for now. Thank you.
+[2:13-2:21] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:21-2:23] Karen Moore: Couldn't be happier. Thanks.
+[2:23-2:28] Sarah: You're welcome, Karen Moore. Thank you for calling Simple Telecom. Have a great day.
+[2:28-2:29] Karen Moore: Goodbye.","Karen Moore called Simple Telecom to inquire about loyalty offers as her initial promotional pricing was ending. Sarah, the agent, located the account using the subscriber key and presented a couple of new options. Karen expressed interest in hearing more about option X. The call ended with Karen satisfied with the service.","loyalty offers, promotional pricing, subscriber key, account details, new promotions, option X, Simple Telecom, customer service, service plan, satisfaction",Positive. Karen explicitly stated she 'Couldn't be happier' with the service.,Sarah offered to check for new promotions and presented two options: a new offer for X or a slight upgrade to Y plan.,"Provide Karen Moore with detailed information about option X., Follow up with Karen Moore to see if she wants to proceed with option X or Y.",,,
+gs://aj1-test/generated_contract_audio/Linda_Clark_UDLcrndrK79l3mktL02zepkML1keTkTY6lmLeTC0_Sarah_20250603_183729.mp3,UDLcrndrK79l3mktL02zepkML1keTkTY6lmLeTC0,Sarah,"[0:00-0:08] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Linda Clark?
+[0:08-0:13] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:13-0:26] Linda Clark: Yes, my subscriber key is UDlCRNDRK79L3MKT+L02ZPKML1KETKTY6LMLetcetera0equals.
+[0:26-0:38] Sarah: Thank you, Linda Clark. I've successfully located your account with subscriber key UDlCRNDRK79L3MKT+L02ZPKML1KETKTY6LML etcetera0equals. How can I assist you today?
+[0:38-0:53] Linda Clark: I'm reviewing my finances and while I like the Symbol Standard plan, I need to understand the early termination conditions, just in case. The fee is based on early termination fee calculated as 50% of remaining, right?
+[0:53-1:10] Sarah: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your 24 months term.
+[1:10-1:16] Linda Clark: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:16-1:26] Sarah: That's a good way to estimate it, yes. It would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:26-1:32] Linda Clark: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:32-1:38] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:38-1:42] Linda Clark: No, I think that covers my main question for now. Thank you.
+[1:42-1:47] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:47-1:49] Linda Clark: Yes, quite clear.
+[1:49-1:55] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:55-1:59] Linda Clark: No, I think that covers my main question for now. Thank you.
+[1:59-2:04] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:04-2:06] Linda Clark: Yes, quite clear.
+[2:06-2:14] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:14-2:17] Linda Clark: Couldn't be happier. Thanks.
+[2:17-2:22] Sarah: You're welcome, Linda Clark. Thank you for calling Symbol Telecom. Have a great day.
+[2:22-2:23] Linda Clark: Goodbye.","Linda Clark called Symbol Telecom to inquire about the early termination conditions of her service plan. Sarah, the agent, clarified the early termination fee calculation, which is 50% of the remaining monthly charges or 50 pounds. Linda was satisfied with the explanation and had no further questions.","early termination fee, service plan, subscriber key, Symbol Telecom, monthly charges, contract, cancellation, customer service, clarification, finances",Positive. The customer was satisfied with the agent's explanation and expressed gratitude.,The agent clarified the early termination fee calculation based on the customer's contract.,"",,,
+gs://aj1-test/generated_contract_audio/Mark_Smith_GVnmyks2FcWKxTKw4HrzViunnLjx9WtJqwU7uCv9us_Sarah_20250603_183731.mp3,GVnmyks2FcWKxTKw4HrzViunnLjx9WtJqwU7uCv9us,Sarah,"[0:00-0:12] Sarah: Thank you for reaching Simple Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today? Mark Smith.
+[0:12-0:18] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:18-0:28] Mark Smith: Yes, my subscriber key is: GVNMYS2FCWKTKW4hersVnLee9WTJQWU7UCV9USequals.
+[0:28-0:41] Sarah: Thank you, Mark Smith. I've successfully located your account with subscriber key, GVNMYS2FCWKTKW4hersVnLee9WTJQWU7UCV9USequals. How can I assist you today?
+[0:41-0:57] Mark Smith: My last bill was a bit higher than usual. I believe my first three months half price, 12 pounds and 50 pence per month then 25 pounds per month on the symbol standard plan might have expired.
+[0:57-1:01] Mark Smith: Can you check and see if there are any new offers available?
+[1:01-1:21] Sarah: I can check that for you. Yes, it looks like your first three months half price, 12 pounds and 50 pence per month then 25 pounds per month recently concluded. I understand you'd like to see if there are new promotions. Let me see what's available for valued customers like yourself.
+[1:21-1:25] Mark Smith: Okay, thank you. I'd appreciate that.
+[1:25-1:37] Sarah: Alright, I have found a couple of options. We have a new offer for X or a slight upgrade to Y plan for a small additional fee. Would you like to hear more about these?
+[1:37-1:40] Mark Smith: Yes, tell me about option X.
+[1:40-1:47] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:47-1:51] Mark Smith: No, I think that covers my main question for now. Thank you.
+[1:51-1:57] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:57-1:59] Mark Smith: Yes, quite clear.
+[1:59-2:05] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:05-2:09] Mark Smith: No, I think that covers my main question for now. Thank you.
+[2:09-2:15] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:15-2:17] Mark Smith: Yes, quite clear.
+[2:17-2:26] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:26-2:29] Mark Smith: Yes, I'm satisfied with that outcome.
+[2:29-2:34] Sarah: You're welcome, Mark Smith. Thank you for calling Simple Telecom. Have a great day.
+[2:34-2:35] Mark Smith: Goodbye.","Mark Smith called Simple Telecom because his last bill was higher than expected, as his initial three-month half-price promotion had expired. He inquired about new available offers. The agent, Sarah, confirmed the expiration of the promotion and presented two new options: offer X and an upgrade to plan Y. Mark requested more information about option X. The call concluded with Mark expressing satisfaction with the service.","Simple Telecom, subscriber key, billing issue, half-price promotion, new offers, plan upgrade, customer satisfaction, option X, plan Y, expired promotion",Positive,The agent offered two new options to the customer after confirming the expiration of his initial promotion: a new offer X and an upgrade to plan Y.,"Provide Mark Smith with detailed information about offer X., Follow up with Mark Smith to see if he wants to proceed with offer X or plan Y upgrade., Ensure the billing system accurately reflects the new plan or offer chosen by Mark Smith.",,,
+gs://aj1-test/generated_contract_audio/Matthew_Wilson_2kQBMhMrHMdw7dib85MNPnehjnkA63KIiQ2JoCxVk_Sarah_20250603_183737.mp3,2kQBMhMrHMdw7dib85MNPnehjnkA63KIiQ2JoCxVk,Sarah,"[0:00-0:09] Sarah: Thank you for reaching Symbol Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today?
+[0:09-0:16] Matthew Wilson: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:16-0:27] Customer: Yes, my subscriber key is 2KQBMHMRHMDW7DIB85MNPN+EHJNKA63KEYQ2JOCXVK=.
+[0:27-0:38] Sarah: Thank you, Matthew Wilson. I've successfully located your account with subscriber key 2KQBMHMRHMDW7DIB85MNPN+EHJNKA63KEYQ2JOCXVK=. How can I assist you today?
+[0:38-0:52] Customer: I'm considering my options and wanted to understand what the early termination fee would be if I were to cancel my one-month contract before the 4th of April 2025. My current plan is the Symbol Standard plan.
+[0:52-1:10] Sarah: I can certainly clarify that for you. According to your contract, the early termination fee is early termination fee calculated as 50% of remaining monthly charges or 50 pounds. It's typically calculated based on the remaining months in your one-month term.
+[1:10-1:17] Customer: Okay, that gives me a better idea. So if I have X months left, it would be roughly Y?
+[1:17-1:29] Sarah: That's a good way to estimate it. Yes. It would depend on the exact number of remaining days. Would you like me to calculate the precise amount for you today if you were to cancel?
+[1:29-1:35] Customer: No, not right now. I'm just exploring options. Thanks for the clarification.
+[1:35-1:42] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:42-1:47] Customer: No, I think that covers my main question for now. Thank you.
+[1:47-1:52] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:52-1:54] Customer: Yes, quite clear.
+[1:54-2:01] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[2:01-2:06] Customer: No, I think that covers my main question for now. Thank you.
+[2:06-2:11] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[2:11-2:13] Customer: Yes, quite clear.
+[2:13-2:23] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:23-2:26] Customer: You've been great. Thanks.
+[2:26-2:33] Sarah: You're welcome, Matthew Wilson. Thank you for calling Symbol Telecom. Have a great day.
+[2:33-2:34] Customer: Goodbye.","Matthew Wilson called Symbol Telecom to inquire about the early termination fee for his one-month contract under the Symbol Standard plan. Sarah clarified the fee calculation, which is 50% of the remaining monthly charges or 50 pounds. Matthew was satisfied with the explanation and did not require further assistance.","early termination fee, Symbol Telecom, one-month contract, Symbol Standard plan, subscriber key, cancellation, monthly charges, customer service, Sarah, Matthew Wilson",Positive. The customer expressed satisfaction with the service provided by Sarah.,Sarah explained the early termination fee calculation based on the customer's contract and offered to calculate the precise amount if the customer was considering canceling immediately.,"",,,
+gs://aj1-test/generated_contract_audio/Thomas_Martinez_dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE_Sarah_20250603_183749.mp3,dQnFtCLrP43m3NAMK3fdblD2M0UBjOf79Jl23Oy6mCE,Sarah,"[0:00-0:08] Sarah: Thank you for reaching Simple Telecom. My name is Sarah. I understand you might be calling about an issue, and I'm here to help. How can I assist you today, Thomas Martinez?
+[0:08-0:13] Sarah: To get started, could you please provide your subscriber key so I can pull up your account details?
+[0:13-0:25] Thomas Martinez: Yes, my subscriber key is DQNFTCLRP43m3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals.
+[0:25-0:39] Sarah: Thank you, Thomas Martinez. I've successfully located your account with subscriber key DQNFTCLRP43m3NAMK3FDBLD2M0UBJOF79JL23OY6MCE equals. How can I assist you today?
+[0:39-0:49] Thomas Martinez: I'm generally happy, but I've run some speed tests and my 100 megabits per second ultrafast seems to be underperforming slightly. Can we check if there's an issue?
+[0:49-1:01] Sarah: I'm sorry to hear you're experiencing issues with your 100 megabits per second ultrafast speeds. Let's run some diagnostics. Could you tell me if you've tried rebooting your router, the standard model?
+[1:01-1:06] Thomas Martinez: Yes, I tried that earlier today, but it didn't seem to make much difference.
+[1:06-1:24] Sarah: Okay, thank you for trying that. I'm checking the line from our end. I see no immediate issues on the network side. We can try a few more troubleshooting steps, or I can schedule a technician to visit. There might also be an SLA clause regarding sustained underperformance if this continues.
+[1:24-1:28] Thomas Martinez: Let's try some troubleshooting steps first. What's next?
+[1:28-1:33] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:33-1:36] Thomas Martinez: No, I think that covers my main question for now. Thank you.
+[1:36-1:41] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:41-1:43] Thomas Martinez: Yes, quite clear.
+[1:43-1:48] Sarah: Is there anything else I can clarify for you regarding this, or any other aspect of your service today?
+[1:48-1:51] Thomas Martinez: No, I think that covers my main question for now. Thank you.
+[1:51-1:56] Sarah: Just to be sure, are you clear on the details we discussed about your service_plan?
+[1:56-1:58] Thomas Martinez: Yes, quite clear.
+[1:58-2:07] Sarah: Before we finish, I just wanted to check if you were satisfied with how I handled your query today, and if there's anything more I can do for you?
+[2:07-2:09] Thomas Martinez: Couldn't be happier. Thanks.
+[2:09-2:15] Sarah: You're welcome, Thomas Martinez. Thank you for calling Simple Telecom. Have a great day.
+[2:15-2:16] Thomas Martinez: Goodbye.","Thomas Martinez called Simple Telecom to report that his 100 megabits per second ultrafast internet service was underperforming. He had already tried rebooting his router. The agent, Sarah, checked the line and found no immediate issues. She offered further troubleshooting steps or scheduling a technician visit. The customer opted for troubleshooting steps first. The call ended with a satisfaction check, and the customer expressed satisfaction with the service.","Simple Telecom, ultrafast internet, underperforming, speed test, troubleshooting, subscriber key, reboot router, technician visit, SLA clause, satisfaction check",Positive. The customer expressed satisfaction with the agent's handling of the query.,"The agent offered to run diagnostics, suggested further troubleshooting steps, or scheduling a technician visit, also mentioning a potential SLA clause.","Provide the customer with a set of troubleshooting steps to try., Monitor the customer's internet speed and performance after the troubleshooting steps are applied., If the issue persists, schedule a technician visit to investigate the problem further., Review the SLA clause regarding sustained underperformance to determine if the customer is eligible for any compensation or service adjustments.",,,
